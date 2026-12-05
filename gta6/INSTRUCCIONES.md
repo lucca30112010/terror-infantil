@@ -13,7 +13,7 @@ Short vertical (1080x1920, 40-60 s) con estética synthwave (atardecer, palmeras
    historia del desarrollo, noticias recientes de Rockstar/Take-Two. Usa fuentes fiables (Rockstar, Take-Two,
    IGN, GameSpot, Eurogamer, PC Gamer, Kotaku, The Verge, Forbes...). Si una cifra solo aparece en blogs
    o rumores, no la uses o di claramente "se rumorea". Nunca inventes datos.
-4. Escribe `guiones/AAAA-MM-DD.json` (formato en la cabecera de `generar_gta.py`; usa el de 2026-12-05 como
+4. Escribe `guiones/AAAA-MM-DD.json` (formato en la cabecera de `generar_gta.py`; usa el de 2026-12-06 como
    plantilla). Incluye la lista `fuentes` con las URLs usadas. El tercer dato debe ser el más sorprendente.
 5. Genera: `python3 generar_gta.py guiones/AAAA-MM-DD.json` → `videos/AAAA-MM-DD.mp4` (~1 min).
    Si avisa de que una sección es demasiado alta, acorta textos.
