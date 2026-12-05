@@ -1,0 +1,63 @@
+{
+  "serie": "historias",
+  "cabecera": "TU MENTE, EXPLICADA",
+  "cta": "UNA IDEA PARA TU MENTE CADA DÍA · SÍGUENOS",
+  "narrador": {"voz": "ef_dora", "vel": 0.97, "tono": 0},
+  "personajes": {
+    "marta": {"peinado": "largo", "piel": 1, "pelo": 1, "ropa": 1, "pantalon": 0, "gafas": false,
+              "voz": "ef_dora", "vel": 1.08, "tono": 3},
+    "ana": {"peinado": "rizado", "piel": 3, "pelo": 0, "ropa": 2, "pantalon": 2, "gafas": false,
+            "voz": "ef_dora", "vel": 1.12, "tono": 5},
+    "jefe": {"peinado": "corto", "piel": 0, "pelo": 5, "ropa": 5, "pantalon": 1, "gafas": true,
+             "voz": "em_alex", "vel": 1.0, "tono": -1}
+  },
+  "escenas": [
+    {
+      "fondo": "oficina",
+      "personajes": [{"id": "ana", "x": 200, "cara": "feliz"}, {"id": "marta", "x": 540, "cara": "neutral"},
+                     {"id": "jefe", "x": 880, "cara": "neutral"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "¿Por qué UNA crítica pesa más que DIEZ elogios?",
+         "voz": "¿Por qué una crítica pesa más que diez elogios?", "tarjeta": "1 CRÍTICA > 10 ELOGIOS"},
+        {"quien": "ana", "texto": "¡Marta, tu presentación fue genial!", "voz": "¡Marta, tu presentación fue genial!",
+         "caras": {"marta": "feliz"}, "icono": {"tipo": "corazones", "sobre": "marta"}},
+        {"quien": "jefe", "texto": "Muy buena... aunque la diapositiva 3 era un poco confusa.",
+         "voz": "Muy buena... aunque la diapositiva tres era un poco confusa.",
+         "caras": {"marta": "sorprendido"}}
+      ]
+    },
+    {
+      "fondo": "habitacion_noche",
+      "personajes": [{"id": "marta", "x": 540, "cara": "triste", "pose": "cara"}],
+      "lineas": [
+        {"quien": "marta", "texto": "Seguro que piensan que lo hago fatal...", "pensamiento": true,
+         "icono": {"tipo": "nube", "sobre": "marta"}},
+        {"quien": "narrador", "texto": "No es que Marta sea negativa. Es su cerebro: se llama sesgo de negatividad.",
+         "tarjeta": "SESGO DE NEGATIVIDAD", "caras": {"marta": "pensativo"}, "poses": {"marta": "normal"}},
+        {"quien": "narrador", "texto": "Para nuestros antepasados, fijarse en el peligro podía salvarles la vida."}
+      ]
+    },
+    {
+      "fondo": "habitacion",
+      "personajes": [{"id": "marta", "x": 540, "cara": "pensativo"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "El truco: antes de dormir, escribe 3 cosas buenas de tu día.",
+         "voz": "El truco: antes de dormir, escribe tres cosas buenas de tu día.",
+         "tarjeta": "3 COSAS BUENAS", "icono": {"tipo": "bombilla", "sobre": "marta"}, "poses": {"marta": "escribe"}},
+        {"quien": "marta", "texto": "Me felicitaron. Comí con Ana. ¡Terminé a tiempo!",
+         "caras": {"marta": "feliz"}, "icono": {"tipo": "estrellas", "sobre": "marta"}},
+        {"quien": "narrador", "texto": "En un estudio, quienes lo hicieron una semana seguían más felices seis meses después.",
+         "poses": {"marta": "abiertos"}},
+        {"quien": "narrador", "texto": "¿A ti también te pesa más una crítica? Te leo en comentarios.",
+         "tarjeta": "¿TE PASA A TI?", "nota": "Contenido divulgativo. No sustituye la ayuda de un profesional."}
+      ]
+    }
+  ],
+  "titulo_youtube": "Por qué UNA crítica pesa más que DIEZ elogios 🧠 #saludmental",
+  "descripcion": "A Marta le dijeron diez cosas buenas y una mala... y solo pudo pensar en la mala. No es que sea negativa: es el sesgo de negatividad. Y hay un ejercicio de 2 minutos que ayuda a equilibrarlo.\n\n📚 Fuentes:\n- Baumeister, Bratslavsky, Finkenauer y Vohs (2001). Bad is stronger than good. Review of General Psychology.\n- Seligman, Steen, Park y Peterson (2005). Positive psychology progress. American Psychologist.\n\nEste contenido es divulgativo y no sustituye la ayuda de un profesional de la salud mental. Si lo estás pasando mal, habla con alguien de confianza o con un profesional. En España puedes llamar gratis al 024 (24 h). Si estás en otro país, busca la línea de ayuda de tu zona.\n\n#saludmental #psicologia #bienestar #shorts",
+  "etiquetas": ["salud mental", "psicología", "sesgo de negatividad", "autoestima", "gratitud", "animación", "shorts"],
+  "fuentes": [
+    "https://journals.sagepub.com/doi/10.1207/S15327957PSPR0504_2",
+    "https://pubmed.ncbi.nlm.nih.gov/16045394/"
+  ]
+}
