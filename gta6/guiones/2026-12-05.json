@@ -1,0 +1,51 @@
+{
+  "cabecera": "SECRETOS DE LOS SANTOS",
+  "voz": "em_alex",
+  "velocidad": 1.12,
+  "secciones": [
+    {"elementos": [
+      {"tipo": "titulo", "texto": "3 DATOS DE GTA 6", "voz": "Tres datos de GTA seis..."},
+      {"tipo": "subtitulo", "texto": "que casi nadie sabe", "voz": "que casi nadie sabe."},
+      {"tipo": "nota", "texto": "(el último te va a volar la cabeza)", "voz": "Y el último te va a volar la cabeza."}
+    ]},
+    {"elementos": [
+      {"tipo": "insignia", "texto": "DATO #1"},
+      {"tipo": "numero", "texto": "$3.790", "voz": "Dato uno: tres mil setecientos noventa millones de dólares."},
+      {"tipo": "unidad", "texto": "millones de dólares"},
+      {"tipo": "destacado", "texto": "¡en un solo día!", "voz": "¡En un solo día!"},
+      {"tipo": "parrafo", "texto": "Es el lanzamiento de entretenimiento más grande de la historia: casi cinco veces lo que hizo GTA V en su estreno.", "voz": "Es el lanzamiento de entretenimiento más grande de la historia. Casi cinco veces lo que hizo GTA cinco en su estreno."}
+    ]},
+    {"elementos": [
+      {"tipo": "insignia", "texto": "DATO #2"},
+      {"tipo": "titulo", "texto": "El tráiler que rompió YouTube", "voz": "Dato dos: el tráiler que rompió YouTube."},
+      {"tipo": "numero", "texto": "93", "voz": "El primer tráiler sumó más de noventa y tres millones de visitas"},
+      {"tipo": "unidad", "texto": "millones de visitas en 24 horas"},
+      {"tipo": "parrafo", "texto": "Le quitó el récord a MrBeast. Y el segundo tráiler llegó a 475 millones contando todas las redes.", "voz": "en solo veinticuatro horas. Le quitó el récord a Místerbist. Y el segundo tráiler llegó a cuatrocientos setenta y cinco millones, contando todas las redes."}
+    ]},
+    {"elementos": [
+      {"tipo": "insignia", "texto": "DATO #3"},
+      {"tipo": "titulo", "texto": "Leonida es Florida", "voz": "Dato tres: Leonida es Florida."},
+      {"tipo": "nota", "texto": "Casi todo el mapa copia lugares reales:", "voz": "Casi todo el mapa copia lugares reales."},
+      {"tipo": "fila", "a": "Vice City", "b": "Miami", "voz": "Vais Siti es Miami."},
+      {"tipo": "fila", "a": "Grassrivers", "b": "Everglades", "voz": "Grasrívers son los Éverglades, con caimanes y flamencos."},
+      {"tipo": "fila", "a": "Leonida Keys", "b": "Cayos de Florida", "voz": "Y los Leonida Kis son los Cayos de Florida."},
+      {"tipo": "parrafo", "texto": "Pero el Monte Kalaga es inventado... ¡porque en Florida no hay montañas!", "voz": "Pero el monte Kalaga es inventado... ¡porque en Florida no hay montañas!"}
+    ]},
+    {"elementos": [
+      {"tipo": "titulo", "texto": "¿Cuál sabías?", "voz": "¿Cuál sabías?"},
+      {"tipo": "subtitulo", "texto": "Escríbelo en los comentarios", "voz": "Escríbelo en los comentarios."},
+      {"tipo": "boton", "texto": "Síguenos para más secretos de GTA", "voz": "Y síguenos para más secretos de GTA."}
+    ]}
+  ],
+  "titulo_youtube": "3 DATOS DE GTA 6 que casi nadie sabe 🤯 (el último te va a volar la cabeza)",
+  "descripcion": "GTA 6 ganó 3.790 millones de dólares en su primer día, su tráiler rompió YouTube... y su mapa esconde un secreto. ¿Cuál sabías? 👇\n\nFuentes: Take-Two (ventas del primer día), YouTube (récord del tráiler).\n\n#gta6 #gtavi #gta #secretosdegta #shorts",
+  "etiquetas": ["gta 6", "gta vi", "gta 6 datos", "secretos gta 6", "curiosidades gta 6", "leonida", "vice city", "shorts"],
+  "fuentes": [
+    "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+    "https://www.forbes.com/sites/antoniopequenoiv/2026/11/20/gta-6-raked-in-38-billion-sales-on-first-day-the-largest-entertainment-launch-ever/",
+    "https://www.youtube.com/trends/articles/grand-theft-auto-vi-trailer-new-record",
+    "https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/",
+    "https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+  ]
+}
