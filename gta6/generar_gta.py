@@ -52,6 +52,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import sfx  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 24000
+DEFECTOS_VOZ = ("ef_dora", 1.25)
+MUSICA = None  # se asigna abajo; otros canales pueden cambiarla
 TONO = 1  # semitonos que se sube la voz (lo fija el JSON con "tono")
 AQUI = os.path.dirname(os.path.abspath(__file__))
 MODELOS = os.path.join(AQUI, "..", "modelos")
@@ -485,14 +487,18 @@ class Render:
                 if e["tipo"] != "numero":
                     self.imgs[(si, ei)] = elemento_img(e)
         self.cache_num = {}
-        self.cta = elemento_img({"tipo": "insignia", "texto": "SÍGUENOS PARA MÁS SECRETOS DE GTA"})
+        self.cta = elemento_img({"tipo": "insignia", "texto": plan.get("cta_texto", "SÍGUENOS PARA MÁS SECRETOS DE GTA")})
 
-    def cuadro(self, n):
-        t = n / FPS
+    def fondo_cuadro(self, t):
         base = self.bg.copy()
         for (x, y, s, f) in self.estrellas:
             v = 0.5 + 0.5 * math.sin(t * 2.2 + f)
             base[y:y + s, x:x + s] = base[y:y + s, x:x + s] * (1 - v) + 255 * v
+        return base
+
+    def cuadro(self, n):
+        t = n / FPS
+        base = self.fondo_cuadro(t)
         alfa_sobre(base, self.cab, 0, 70)
         for si, s in enumerate(self.plan["secciones"]):
             if not (s["ini"] - 0.01 <= t < s["fin"]):
@@ -579,6 +585,7 @@ def main():
 
     global TONO
     TONO = g.get("tono", 1)
+    voz_def, vel_def = DEFECTOS_VOZ
     lineas, refs = [], []
     for si, s in enumerate(g["secciones"]):
         conv = [ei for ei, e in enumerate(s["elementos"]) if e.get("voz")]
@@ -586,7 +593,7 @@ def main():
             pausa = 0.55 if k == len(conv) - 1 else 0.18
             lineas.append((s["elementos"][ei]["voz"], pausa))
             refs.append((si, ei))
-    audio, tiempos = sintetizar(lineas, g.get("voz", "ef_dora"), g.get("velocidad", 1.25))
+    audio, tiempos = sintetizar(lineas, g.get("voz", voz_def), g.get("velocidad", vel_def))
     dur = len(audio) / SR + 1.4
 
     secciones = []
@@ -613,6 +620,10 @@ def main():
             alto = elemento_img(e).height
             e["y"] = y
             y += alto + (10 if e["tipo"] in ("numero", "insignia") else 18)
+        if g.get("centrar"):  # centra el bloque de la sección hacia el centro de la pantalla
+            desp = max(0, int(H * 0.40 - (y - 255) / 2) - 255)
+            for e in s["elementos"]:
+                e["y"] += desp
         if y > 1500:
             print(f"AVISO: una sección mide {y}px y puede tapar la interfaz de Shorts; acorta el texto.")
 
@@ -620,15 +631,20 @@ def main():
     sonidos = {"insignia": ("ding", 0.45), "titulo": ("whoosh", 0.6), "subtitulo": ("whoosh", 0.4),
                "nota": ("pop", 0.35), "parrafo": ("pop", 0.35), "fila": ("whoosh", 0.4), "destacado": ("impacto", 0.55),
                "opciones": ("pop", 0.7), "frase": ("whoosh", 0.35), "boton": ("pop", 0.6), "sello": ("impacto", 0.9), "numero": ("impacto", 0.75)}
+    suaves = g.get("efectos") == "suaves"
+    if suaves:
+        sonidos = {"insignia": ("campana", 0.35), "titulo": ("campana", 0.4), "frase": ("whoosh", 0.18),
+                   "parrafo": ("pop", 0.2), "destacado": ("campana", 0.45), "opciones": ("pop", 0.35),
+                   "numero": ("campana", 0.45), "fila": ("whoosh", 0.18)}
     for si, s in enumerate(secciones):
         for ei, e in enumerate(s["elementos"]):
             nombre, vol = sonidos.get(e["tipo"], (None, 0))
             if si == 0 and ei == 0:
-                eventos.append((0.0, "impacto", 0.9))
+                eventos.append((0.0, "campana" if suaves else "impacto", 0.6 if suaves else 0.9))
                 golpes.append((0.0, 0.07, False))
             elif nombre:
                 eventos.append((e["ini"], nombre, vol))
-            if e["tipo"] == "numero":
+            if e["tipo"] == "numero" and not suaves:
                 for k in range(18):
                     eventos.append((e["ini"] + k * 0.07, "tic", 0.5))
                 if re.search(r"[$€]", e["texto"]):
@@ -642,10 +658,11 @@ def main():
     cta = min(mitad, key=lambda x: abs(x - dur * 0.5)) + 1.0 if mitad else dur * 0.5
     eventos.append((cta, "pop", 0.6))
     plan = {"secciones": secciones, "semilla": semilla, "cabecera": g.get("cabecera", "SECRETOS DE LOS SANTOS"),
-            "golpes": golpes, "cta": cta}
+            "golpes": [] if suaves else golpes, "cta": cta,
+            "cta_texto": g.get("cta", "SÍGUENOS PARA MÁS SECRETOS DE GTA")}
     tmp = tempfile.mkdtemp(prefix="gta_")
     v = audio / (np.abs(audio).max() + 1e-9) * 0.9
-    m = musica(dur, semilla)
+    m = MUSICA(dur, semilla)
     vv = np.zeros_like(m)
     vv[:len(v)] = v[:len(m)]
     sf.write(os.path.join(tmp, "voz.wav"), vv, SR)
@@ -673,6 +690,8 @@ def main():
         "-movflags", "+faststart", salida], check=True)
     print(f"OK {salida} ({dur:.1f} s)")
 
+
+MUSICA = musica
 
 if __name__ == "__main__":
     main()

@@ -112,7 +112,15 @@ def subida(d=1.0):
     return _norm((0.6 * ton + ruido) * env) * 0.6
 
 
-EFECTOS = {"whoosh": whoosh, "impacto": impacto, "susto": susto, "pop": pop, "ding": ding,
+def campana(d=2.5):
+    """Cuenco tibetano suave."""
+    t = _t(d)
+    x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in
+            ((528.0, 1.0, 1.4), (1056.5, 0.35, 2.2), (1587.0, 0.18, 3.0), (531.5, 0.6, 1.4)))
+    return _norm(x * np.minimum(1, t / 0.01)) * 0.6
+
+
+EFECTOS = {"campana": campana, "whoosh": whoosh, "impacto": impacto, "susto": susto, "pop": pop, "ding": ding,
            "tic": tic, "caja": caja, "ulular": ulular, "subida": subida}
 _cache = {}
 

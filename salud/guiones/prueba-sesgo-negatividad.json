@@ -1,0 +1,102 @@
+{
+  "serie": "tu-cerebro",
+  "cabecera": "TU MENTE, EXPLICADA",
+  "cta": "UNA IDEA PARA TU MENTE CADA DÍA · SÍGUENOS",
+  "efectos": "suaves",
+  "tono": 0,
+  "secciones": [
+    {
+      "elementos": [
+        {
+          "tipo": "frase",
+          "texto": "Tu cerebro le da más peso a lo *malo* que a lo *bueno*",
+          "voz": "Tu cerebro le da más peso a lo malo... que a lo bueno."
+        },
+        {
+          "tipo": "frase",
+          "texto": "y lo hace *a propósito*",
+          "voz": "Y lo hace a propósito."
+        }
+      ]
+    },
+    {
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "Sesgo de negatividad",
+          "voz": "Se llama sesgo de negatividad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para nuestros antepasados, fijarse antes en un peligro que en algo bonito podía salvarles la vida.",
+          "voz": "Para nuestros antepasados, fijarse antes en un peligro que en algo bonito... podía salvarles la vida."
+        },
+        {
+          "tipo": "frase",
+          "texto": "Por eso una *crítica* pesa más que muchos *elogios*",
+          "voz": "Por eso, hoy, una crítica pesa más que muchos elogios."
+        }
+      ]
+    },
+    {
+      "elementos": [
+        {
+          "tipo": "insignia",
+          "texto": "PRUEBA ESTO HOY"
+        },
+        {
+          "tipo": "frase",
+          "texto": "Antes de dormir, escribe *3 cosas buenas* de tu día",
+          "voz": "Antes de dormir, escribe tres cosas buenas de tu día... y por qué pasaron."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un estudio de 2005, quienes lo hicieron una semana se sentían más felices incluso seis meses después.",
+          "voz": "En un estudio de dos mil cinco, quienes lo hicieron durante una semana... se sentían más felices incluso seis meses después."
+        }
+      ]
+    },
+    {
+      "elementos": [
+        {
+          "tipo": "frase",
+          "texto": "Tu cerebro busca lo *malo*...",
+          "voz": "Tu cerebro busca lo malo..."
+        },
+        {
+          "tipo": "frase",
+          "texto": "pero puedes enseñarle a ver lo *bueno*",
+          "voz": "pero tú puedes enseñarle a ver lo bueno."
+        },
+        {
+          "tipo": "opciones",
+          "a": "Lo probaré",
+          "b": "Ya lo hago",
+          "voz": "¿Lo vas a probar esta noche?"
+        },
+        {
+          "tipo": "nota",
+          "texto": "Contenido divulgativo. No sustituye la ayuda de un profesional."
+        }
+      ]
+    }
+  ],
+  "titulo_youtube": "Por qué tu cerebro se fija más en lo MALO (y cómo cambiarlo) 🧠",
+  "descripcion": "Una crítica pesa más que muchos elogios. No es que seas negativo: tu cerebro está programado así para protegerte. Se llama sesgo de negatividad... y hay un ejercicio de 2 minutos que ayuda a equilibrarlo.\n\n📚 Fuentes:\n- Baumeister, Bratslavsky, Finkenauer y Vohs (2001). Bad is stronger than good. Review of General Psychology.\n- Seligman, Steen, Park y Peterson (2005). Positive psychology progress. American Psychologist.\n\nEste contenido es divulgativo y no sustituye la ayuda de un profesional de la salud mental. Si lo estás pasando mal, habla con alguien de confianza o con un profesional. En España puedes llamar gratis al 024 (atención a la conducta suicida, 24 h). Si estás en otro país, busca la línea de ayuda de tu zona.\n\n#saludmental #psicologia #bienestar #shorts",
+  "etiquetas": [
+    "salud mental",
+    "psicología",
+    "sesgo de negatividad",
+    "bienestar emocional",
+    "gratitud",
+    "ansiedad",
+    "shorts"
+  ],
+  "fuentes": [
+    "https://journals.sagepub.com/doi/10.1207/S15327957PSPR0504_2",
+    "https://fbaum.unc.edu/teaching/articles/Baumeister_2001.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/24469930/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380267"
+  ],
+  "centrar": true
+}
