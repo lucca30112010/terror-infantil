@@ -21,7 +21,7 @@ Short vertical (1080x1920, 40-60 s) con estética synthwave (atardecer, palmeras
 7. Commit + push a `main`. Enlace directo:
    `https://raw.githubusercontent.com/lucca30112010/terror-infantil/main/gta6/videos/AAAA-MM-DD.mp4`
    (comprueba que da 200).
-8. Sube con Windsor.ai: `execute_action`, connector `youtube`, **account `158037`** (canal SLS-SANTOS17),
+8. Sube con Windsor.ai: `execute_action`, connector `youtube`, **account `158043`** (canal SLS-SANTOS17),
    action `upload_video`, `made_for_kids`: **false**, `category_id`: "20" (Juegos), título/descr./etiquetas
    del guion. Si aún no son las 19:00 de Madrid: `privacy_status` "private" + `publish_at` hoy 19:00
    Europe/Madrid; si ya pasó: "public".
@@ -35,3 +35,13 @@ Short vertical (1080x1920, 40-60 s) con estética synthwave (atardecer, palmeras
 - No uses imágenes, logos, capturas ni música de Rockstar: solo los gráficos propios del generador.
 - Título de YouTube con gancho (máx. 100 caracteres), descripción con fuentes y hashtags
   `#gta6 #gtavi #gta #shorts`.
+
+## Casos especiales
+
+- Si ya existen el guion y el video de hoy pero no están en `registro.md` (p. ej. no se pudieron subir),
+  no crees otro: sube ese.
+- Si Windsor responde que la cuota o capacidad diaria de YouTube está agotada (se reinicia a las 09:00 de
+  Madrid), deja el video listo en el repo y programa un reintento con `send_later` 2 horas después.
+  Si a las 18:30 sigue sin poder subirse, súbelo al día siguiente como público.
+- Si Windsor dice que la cuenta `158043` no está disponible, usa `get_connectors` para ver el id actual
+  de la misma cuenta (el id cambia si se vuelve a conectar) y actualiza este archivo.

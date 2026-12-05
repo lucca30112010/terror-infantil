@@ -55,3 +55,13 @@ miedo **suave y apta para niños**, narrada y con subtítulos animados.
   "¿y si...?" inquietante, nunca cruel.
 - Historias originales; no copies personajes ni cuentos de otras marcas o autores.
 - Como es "hecho para niños", los comentarios están desactivados: no pidas que comenten.
+
+## Casos especiales
+
+- Si ya existen el guion y el video de hoy pero no están en `registro.md` (p. ej. no se pudieron subir),
+  no crees otro: sube ese.
+- Si Windsor responde que la cuota o capacidad diaria de YouTube está agotada (se reinicia a las 09:00 de
+  Madrid), deja el video listo en el repo y programa un reintento con `send_later` 2 horas después.
+  Si a las 18:30 sigue sin poder subirse, súbelo al día siguiente como público.
+- Si Windsor dice que la cuenta `157954` no está disponible, usa `get_connectors` para ver el id actual
+  de la misma cuenta (el id cambia si se vuelve a conectar) y actualiza este archivo.
