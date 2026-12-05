@@ -11,8 +11,9 @@ miedo **suave y apta para niños**, narrada y con subtítulos animados.
 3. Escribe `historias/AAAA-MM-DD.json` (formato abajo).
 4. Genera: `python3 generar.py historias/AAAA-MM-DD.json` → `videos/AAAA-MM-DD.mp4` (~1 min).
 5. Revisa unos fotogramas (ffmpeg `select` + `tile`) para comprobar que se ve bien.
-6. Aloja el video: `gh release create AAAA-MM-DD videos/AAAA-MM-DD.mp4 --repo lucca30112010/terror-infantil --title "..." --notes "..."`.
-   Enlace directo: `https://github.com/lucca30112010/terror-infantil/releases/download/AAAA-MM-DD/AAAA-MM-DD.mp4`
+6. Aloja el video: haz commit de `videos/AAAA-MM-DD.mp4` y push a `main` (esta sesión no puede crear releases).
+   Enlace directo: `https://raw.githubusercontent.com/lucca30112010/terror-infantil/main/videos/AAAA-MM-DD.mp4`
+   Comprueba con `curl -sL -o /dev/null -w "%{http_code}"` que devuelve 200 antes de subir.
 7. Sube a YouTube con el conector Windsor.ai (`execute_action`, connector `youtube`, account `157954`,
    action `upload_video`) con:
    - `video_url`: el enlace del paso 6
