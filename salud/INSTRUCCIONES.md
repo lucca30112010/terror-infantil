@@ -7,10 +7,7 @@ estructura (no de contenido): `guiones/prueba-historia-critica.json`.
 
 ## Cuenta de YouTube
 
-- Account de Windsor: **PENDIENTE** (el dueño tiene que crear el canal y conectarlo). Para encontrarla:
-  `get_connectors` y busca una cuenta de `youtube` que NO sea `157954` (terror) ni `158043` (GTA).
-  Si la encuentras, escribe aquí su id y úsala. Si no existe todavía, no subas nada: genera y guarda el
-  video del día igualmente (se subirá cuando esté conectada) y termina.
+- **Account de Windsor: `158254`** (tumente-...@pages.plusgoogle.com).
 - Primer video del canal: si `registro.md` está vacío, sube primero `videos/prueba-historia-critica.mp4`
   (guion `guiones/prueba-historia-critica.json`) en lugar de crear uno nuevo ese día.
 
