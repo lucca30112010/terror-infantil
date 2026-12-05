@@ -14,7 +14,7 @@ Short vertical (1080x1920, 40-60 s) con estética synthwave (atardecer, palmeras
    IGN, GameSpot, Eurogamer, PC Gamer, Kotaku, The Verge, Forbes...). Si una cifra solo aparece en blogs
    o rumores, no la uses o di claramente "se rumorea". Nunca inventes datos.
 4. Escribe `guiones/AAAA-MM-DD.json` (formato en la cabecera de `generar_gta.py`; usa el de 2026-12-06 como
-   plantilla). Incluye la lista `fuentes` con las URLs usadas. El tercer dato debe ser el más sorprendente.
+   plantilla de estructura, no de contenido). Incluye la lista `fuentes` con las URLs usadas. El tercer dato debe ser el más sorprendente.
 5. Genera: `python3 generar_gta.py guiones/AAAA-MM-DD.json` → `videos/AAAA-MM-DD.mp4` (~1 min).
    Si avisa de que una sección es demasiado alta, acorta textos.
 6. Revisa unos fotogramas (ffmpeg `select` + `tile`).
@@ -27,14 +27,37 @@ Short vertical (1080x1920, 40-60 s) con estética synthwave (atardecer, palmeras
    Europe/Madrid; si ya pasó: "public".
 9. Añade la línea a `registro.md` y haz commit + push.
 
+## Series (rota entre ellas; no repitas la misma serie más de 2 días seguidos)
+
+| Serie | Idea | Elementos típicos |
+|---|---|---|
+| `datos` | "X datos de GTA 6 que casi nadie sabe" (2-3 datos) | insignia, titulo, numero, unidad, parrafo |
+| `real` | "GTA 6 vs la vida real": lugares de Leonida y su equivalente real | titulo, fila, destacado |
+| `mito` | "¿Mito o verdad?": 2-3 afirmaciones y su veredicto | titulo, parrafo, sello (rojo MITO / verde VERDAD) |
+| `noticia` | La noticia de GTA 6 del día/semana (solo si hay una de fuente fiable) | destacado, titulo, parrafo |
+| `record` | Récords y cifras de GTA 6 | numero, unidad, destacado |
+
+Pon `"serie"` en el guion y apúntala en el registro.
+
 ## Reglas
 
-- Textos en pantalla cortos (Bebas en mayúsculas); el detalle va en `parrafo`.
+- **Gancho en el primer segundo:** el primer elemento es lo más impactante del video (una cifra, una
+  afirmación increíble o una pregunta). Nunca empieces con "Hola" ni con el nombre de la serie.
+- **Duración 30-45 s.** Pocas palabras en pantalla (Bebas en mayúsculas); el detalle va en `parrafo`.
+- **Termina con una pregunta para comentar**, idealmente con `opciones` (dos opciones: "¿Lucia o Jason?",
+  "¿Vice City o Los Santos?", "¿Mito o verdad?"). El aviso "SÍGUENOS" ya sale solo a mitad del video.
+- **Título de YouTube llamativo** con la cifra o el dato más fuerte + emoji, sin mentir (máx. 100 caracteres).
 - En `voz` escribe los números con letras y los nombres en inglés como suenan
-  ("Vais Siti", "Místerbist", "GTA seis").
+  ("Vais Siti", "Místerbist", "GTA seis"). Voz por defecto `em_santa` (la más expresiva).
 - No uses imágenes, logos, capturas ni música de Rockstar: solo los gráficos propios del generador.
-- Título de YouTube con gancho (máx. 100 caracteres), descripción con fuentes y hashtags
-  `#gta6 #gtavi #gta #shorts`.
+- Descripción con las fuentes y hashtags `#gta6 #gtavi #gta #shorts`.
+
+## Proteger la monetización (política de "contenido no auténtico" de YouTube)
+
+- Cada video debe aportar información nueva e investigada ese día, con fuentes en la descripción.
+- No repitas datos, ganchos ni preguntas de los últimos 30 días del registro.
+- Rota las series (tabla de arriba) y la estructura dentro de cada serie.
+- Nada de títulos con plantilla fija: cada título debe ser propio de su video.
 
 ## Casos especiales
 

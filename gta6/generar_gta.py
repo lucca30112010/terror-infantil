@@ -25,6 +25,10 @@ Tipos de elemento (todos con "texto"; "voz" opcional = lo que dice el narrador c
   parrafo    texto explicativo en recuadro oscuro
   fila       comparación "A = B" (usa "a" y "b" en vez de "texto")
   boton      botón blanco con flecha (llamada a seguir)
+  sello      sello inclinado tipo "MITO" / "VERDAD" (usa "color": "rojo" o "verde")
+  opciones   pregunta de dos opciones para comentar (usa "a" y "b"), p. ej. LUCIA vs JASON
+El primer elemento es el GANCHO: debe enganchar en 2 segundos (cifra, afirmación o pregunta impactante).
+A mitad del video aparece solo un aviso "SÍGUENOS"; no hace falta terminar con un botón.
 Un elemento sin "voz" aparece a la vez que el anterior (o al empezar la sección).
 """
 import json
@@ -41,6 +45,9 @@ from multiprocessing import Pool
 import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import sfx  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 24000
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -342,6 +349,37 @@ def elemento_img(e, texto=None):
         d.text(((W - f.getlength("=")) / 2, yt), "=", font=f, fill=(255, 120, 200, 255))
         d.text((W * 0.73 - f.getlength(b) / 2, yt), b, font=f, fill=BLANCO + (255,))
         return img
+    if tipo == "sello":
+        col = (60, 220, 100) if e.get("color") == "verde" else (235, 50, 60)
+        f = fnt(BEBAS, 170)
+        tw = f.getlength(txt.upper())
+        sello = Image.new("RGBA", (int(tw) + 120, 260), (0, 0, 0, 0))
+        d = ImageDraw.Draw(sello)
+        d.rounded_rectangle([10, 10, sello.width - 10, 250], radius=24, outline=col + (255,), width=16)
+        bx = f.getbbox(txt.upper())
+        d.text(((sello.width - (bx[2] - bx[0])) / 2 - bx[0], (260 - (bx[3] - bx[1])) / 2 - bx[1]), txt.upper(),
+               font=f, fill=col + (255,))
+        sello = sello.rotate(8, expand=True, resample=Image.BICUBIC)
+        img = Image.new("RGBA", (W, sello.height), (0, 0, 0, 0))
+        img.alpha_composite(sello, ((W - sello.width) // 2, 0))
+        return img
+    if tipo == "opciones":
+        f = fnt(BEBAS, 84)
+        img = Image.new("RGBA", (W, 170), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        for k, (txt2, col) in enumerate(((e["a"], (255, 90, 160)), (e["b"], (70, 190, 255)))):
+            x0 = 60 + k * 500
+            d.rounded_rectangle([x0, 10, x0 + 460, 160], radius=30, fill=col + (255,))
+            t2 = txt2.upper()
+            tam = 84
+            while fnt(BEBAS, tam).getlength(t2) > 420 and tam > 40:
+                tam -= 4
+            ff = fnt(BEBAS, tam)
+            d.text((x0 + 230 - ff.getlength(t2) / 2, 85 - tam * 0.45), t2, font=ff, fill=BLANCO + (255,))
+        fv = fnt(BEBAS, 70)
+        d.ellipse([W / 2 - 46, 39, W / 2 + 46, 131], fill=OSCURO + (255,))
+        d.text((W / 2 - fv.getlength("VS") / 2, 52), "VS", font=fv, fill=AMARILLO + (255,))
+        return img
     if tipo == "boton":
         f = fnt(BEBAS, 74)
         lineas = envolver(txt.upper(), f, 860)
@@ -399,6 +437,7 @@ class Render:
                 if e["tipo"] != "numero":
                     self.imgs[(si, ei)] = elemento_img(e)
         self.cache_num = {}
+        self.cta = elemento_img({"tipo": "insignia", "texto": "SÍGUENOS PARA MÁS SECRETOS DE GTA"})
 
     def cuadro(self, n):
         t = n / FPS
@@ -427,6 +466,8 @@ class Render:
                 y = e["y"]
                 if aparece < 1:
                     esc = 0.7 + 0.3 * (1 - (1 - aparece) ** 3) + 0.06 * math.sin(aparece * math.pi)
+                    if e["tipo"] == "sello":
+                        esc = 1.8 - 0.8 * aparece
                     nw, nh = max(1, int(img.width * esc)), max(1, int(img.height * esc))
                     img2 = img.resize((nw, nh), Image.BILINEAR)
                     alfa_sobre(base, img2, (W - nw) // 2, y + (img.height - nh) // 2, aparece * salida)
@@ -437,7 +478,33 @@ class Render:
                     tri = Image.new("RGBA", (60, 40), (0, 0, 0, 0))
                     ImageDraw.Draw(tri).polygon([(0, 0), (60, 0), (30, 36)], fill=AMARILLO + (255,))
                     alfa_sobre(base, tri, W // 2 - 30, by, aparece * salida)
+        c = self.plan["cta"]
+        if c <= t < c + 3.5:
+            a = min(1, (t - c) / 0.15) * min(1, (c + 3.5 - t) / 0.25)
+            alfa_sobre(base, self.cta, 0, 128, a)
+        base = self.efectos_camara(base, t)
         return np.clip(base, 0, 255).astype(np.uint8)
+
+    def efectos_camara(self, base, t):
+        zoom, dx, dy, flash = 0.0, 0, 0, 0.0
+        for t0, fuerza, sacude in self.plan["golpes"]:
+            if 0 <= t - t0 < 0.8:
+                e = math.exp(-(t - t0) * 6)
+                zoom = max(zoom, fuerza * e)
+                if sacude:
+                    dx += int(16 * e * math.sin((t - t0) * 70))
+                    dy += int(12 * e * math.cos((t - t0) * 55))
+                    flash = max(flash, 0.25 * math.exp(-(t - t0) * 12))
+        if zoom < 0.004 and not dx and not dy and flash < 0.01:
+            return base
+        img = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
+        z = 1 + zoom
+        cw, ch = W / z, H / z
+        x0, y0 = (W - cw) / 2 - dx, (H - ch) / 2 - dy
+        out = np.asarray(img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch)), np.float32)
+        if flash > 0:
+            out = out * (1 - flash) + 255 * flash
+        return out
 
 
 def render_tramo(args):
@@ -469,7 +536,7 @@ def main():
             pausa = 0.55 if k == len(conv) - 1 else 0.18
             lineas.append((s["elementos"][ei]["voz"], pausa))
             refs.append((si, ei))
-    audio, tiempos = sintetizar(lineas, g.get("voz", "em_alex"), g.get("velocidad", 1.1))
+    audio, tiempos = sintetizar(lineas, g.get("voz", "em_santa"), g.get("velocidad", 1.1))
     dur = len(audio) / SR + 1.4
 
     secciones = []
@@ -483,13 +550,15 @@ def main():
             e["ini"] = t_linea[(si, ei)][0] - 0.05 if (si, ei) in t_linea else prev
             prev = e["ini"]
             els.append(e)
+        if si == 0:
+            els[0]["ini"] = 0.0  # el gancho se ve desde el primer fotograma
         secciones.append({"ini": ini_sec, "elementos": els})
     for si, s in enumerate(secciones):
         s["fin"] = secciones[si + 1]["ini"] if si + 1 < len(secciones) else dur
 
     # maquetación vertical: cada sección apilada desde arriba
     for s in secciones:
-        y = 235
+        y = 255
         for e in s["elementos"]:
             alto = elemento_img(e).height
             e["y"] = y
@@ -497,7 +566,33 @@ def main():
         if y > 1500:
             print(f"AVISO: una sección mide {y}px y puede tapar la interfaz de Shorts; acorta el texto.")
 
-    plan = {"secciones": secciones, "semilla": semilla, "cabecera": g.get("cabecera", "SECRETOS DE LOS SANTOS")}
+    eventos, golpes = [], []
+    sonidos = {"insignia": ("ding", 0.45), "titulo": ("whoosh", 0.6), "subtitulo": ("whoosh", 0.4),
+               "nota": ("pop", 0.35), "parrafo": ("pop", 0.35), "fila": ("whoosh", 0.4), "destacado": ("impacto", 0.55),
+               "opciones": ("pop", 0.7), "boton": ("pop", 0.6), "sello": ("impacto", 0.9), "numero": ("impacto", 0.75)}
+    for si, s in enumerate(secciones):
+        for ei, e in enumerate(s["elementos"]):
+            nombre, vol = sonidos.get(e["tipo"], (None, 0))
+            if si == 0 and ei == 0:
+                eventos.append((0.0, "impacto", 0.9))
+                golpes.append((0.0, 0.07, False))
+            elif nombre:
+                eventos.append((e["ini"], nombre, vol))
+            if e["tipo"] == "numero":
+                for k in range(18):
+                    eventos.append((e["ini"] + k * 0.07, "tic", 0.5))
+                if re.search(r"[$€]", e["texto"]):
+                    eventos.append((e["ini"] + 1.3, "caja", 0.7))
+                golpes.append((e["ini"] + 1.3, 0.06, False))
+            if e["tipo"] in ("destacado",):
+                golpes.append((e["ini"], 0.05, False))
+            if e["tipo"] == "sello":
+                golpes.append((e["ini"] + 0.2, 0.08, True))
+    mitad = [s["ini"] for s in secciones[1:]]
+    cta = min(mitad, key=lambda x: abs(x - dur * 0.5)) + 1.0 if mitad else dur * 0.5
+    eventos.append((cta, "pop", 0.6))
+    plan = {"secciones": secciones, "semilla": semilla, "cabecera": g.get("cabecera", "SECRETOS DE LOS SANTOS"),
+            "golpes": golpes, "cta": cta}
     tmp = tempfile.mkdtemp(prefix="gta_")
     v = audio / (np.abs(audio).max() + 1e-9) * 0.9
     m = musica(dur, semilla)
@@ -505,6 +600,7 @@ def main():
     vv[:len(v)] = v[:len(m)]
     sf.write(os.path.join(tmp, "voz.wav"), vv, SR)
     sf.write(os.path.join(tmp, "musica.wav"), m / (np.abs(m).max() + 1e-9) * 0.9, SR)
+    sf.write(os.path.join(tmp, "efectos.wav"), np.clip(sfx.mezclar(eventos, dur), -1, 1), SR)
 
     total = int(dur * FPS)
     nproc = max(1, min(4, os.cpu_count() or 1))
@@ -517,11 +613,11 @@ def main():
     os.makedirs(os.path.dirname(os.path.abspath(salida)), exist_ok=True)
     subprocess.run([
         "ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "lista.txt"),
-        "-i", os.path.join(tmp, "voz.wav"), "-i", os.path.join(tmp, "musica.wav"),
+        "-i", os.path.join(tmp, "voz.wav"), "-i", os.path.join(tmp, "musica.wav"), "-i", os.path.join(tmp, "efectos.wav"),
         "-filter_complex",
-        "[1:a]aresample=48000,asplit=2[vo][sc];[2:a]aresample=48000,volume=0.40[mu];"
+        "[1:a]aresample=48000,asplit=2[vo][sc];[2:a]aresample=48000,volume=0.40[mu];[3:a]aresample=48000,volume=0.5[fx];"
         "[mu][sc]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=300[duck];"
-        "[duck][vo]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",
+        "[duck][vo][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
         "-movflags", "+faststart", salida], check=True)
     print(f"OK {salida} ({dur:.1f} s)")

@@ -28,23 +28,30 @@ miedo **suave y apta para niños**, narrada y con subtítulos animados.
 
 ```json
 {
-  "titulo": "Título corto que se lee al principio",
-  "voz": "ef_dora",
+  "gancho": "La frase más intrigante de la historia, dicha en los primeros 2 segundos...",
+  "titulo": "Título corto para la pantalla",
   "escenas": [
-    {"fondo": "habitacion", "texto": "Una o dos frases."}
+    {"fondo": "habitacion", "texto": "Una o dos frases cortas."},
+    {"fondo": "habitacion", "susto": true, "texto": "La revelación que da el susto."}
   ],
-  "cierre": "Suscríbete y vuelve mañana para otra historia de miedo.",
-  "titulo_youtube": "... 👻 Historia de miedo para niños",
-  "descripcion": "Gancho de 1-2 frases.\n\n...¡Nueva historia cada día a las 19:00!\n\n#historiasdemiedo #cuentosparaniños #terrorinfantil #shorts",
+  "cierre": "Frase final que enlaza con el gancho (bucle)...",
+  "titulo_youtube": "Título llamativo 👀 Historia de miedo para niños",
+  "descripcion": "Gancho de 1-2 frases.\n\n¡Nueva historia cada día a las 19:00!\n\n#historiasdemiedo #cuentosparaniños #shorts",
   "etiquetas": ["historias de miedo para niños", "cuentos de terror infantil", "terror infantil", "shorts"]
 }
 ```
 
-- Fondos disponibles: `bosque`, `casa`, `habitacion`, `escuela`, `desvan`, `parque`.
-- Voces: `ef_dora` (narradora, por defecto), `em_alex`, `em_santa` (narradores).
-- 5-7 escenas, unas 110-150 palabras en total (≈ 50-70 s).
-- Frases cortas; los puntos suspensivos crean pausas de suspense.
-- Escribe los números con letras y evita palabras en inglés (la voz las pronuncia mal).
+- **Gancho (0-2 s):** la imagen o frase más intrigante de la historia, no un saludo ni el título.
+  Bien: "Cada mañana, el osito aparecía con las patas llenas de tierra...". Mal: "Hoy os cuento una historia".
+- Después del gancho, el búho **Susurro** (presentador fijo del canal) dice su frase; el generador la elige
+  sola (o pon `"presentacion"` con una frase nueva de Susurro, corta y en su estilo).
+- **Duración 30-45 s:** 70-100 palabras en total, 4-6 escenas, frases cortas.
+- Marca con `"susto": true` la escena de la revelación (una o dos por historia): suena un golpe y la cámara tiembla.
+- **Cierre en bucle:** la última frase debe enlazar con el gancho para que, al repetirse el video, tenga sentido
+  ("Y a la mañana siguiente... adivina qué pasó."). **No** termines con "suscríbete": el aviso ya sale a mitad.
+- **Título de YouTube llamativo:** curiosidad + emoji, máx. 60-70 caracteres útiles, sin mentir sobre el contenido.
+- Fondos: `bosque`, `casa`, `habitacion`, `escuela`, `desvan`, `parque`. Voz por defecto `em_santa` (la más expresiva).
+- Escribe los números con letras y evita palabras en inglés.
 
 ## Reglas de contenido (es para niños)
 
@@ -65,3 +72,12 @@ miedo **suave y apta para niños**, narrada y con subtítulos animados.
   Si a las 18:30 sigue sin poder subirse, súbelo al día siguiente como público.
 - Si Windsor dice que la cuenta `157954` no está disponible, usa `get_connectors` para ver el id actual
   de la misma cuenta (el id cambia si se vuelve a conectar) y actualiza este archivo.
+
+## Proteger la monetización (política de "contenido no auténtico" de YouTube)
+
+YouTube no paga por contenido repetitivo o producido en masa. Para que cada video aporte algo original:
+- Historia **nueva cada día**: protagonista, objeto/criatura, lugar y giro final distintos a los de los últimos
+  14 días del registro. Alterna tipos de giro: tierno, gracioso, misterio sin resolver, "era otra cosa".
+- No reutilices frases del gancho ni del cierre de días anteriores.
+- Varía los fondos y el orden de escenas; no repitas la misma combinación dos días seguidos.
+- Nada de títulos con plantilla fija: cada título debe ser propio de su historia.
