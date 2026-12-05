@@ -50,7 +50,7 @@ miedo **suave y apta para niños**, narrada y con subtítulos animados.
 - **Cierre en bucle:** la última frase debe enlazar con el gancho para que, al repetirse el video, tenga sentido
   ("Y a la mañana siguiente... adivina qué pasó."). **No** termines con "suscríbete": el aviso ya sale a mitad.
 - **Título de YouTube llamativo:** curiosidad + emoji, máx. 60-70 caracteres útiles, sin mentir sobre el contenido.
-- Fondos: `bosque`, `casa`, `habitacion`, `escuela`, `desvan`, `parque`. Voz por defecto `em_santa` (la más expresiva).
+- Fondos: `bosque`, `casa`, `habitacion`, `escuela`, `desvan`, `parque`. Voz por defecto: Dora rápida (`ef_dora`, velocidad 1.25, +1 semitono), elegida por el dueño; no la cambies.
 - Escribe los números con letras y evita palabras en inglés.
 
 ## Reglas de contenido (es para niños)

@@ -27,6 +27,8 @@ Tipos de elemento (todos con "texto"; "voz" opcional = lo que dice el narrador c
   boton      botón blanco con flecha (llamada a seguir)
   sello      sello inclinado tipo "MITO" / "VERDAD" (usa "color": "rojo" o "verde")
   opciones   pregunta de dos opciones para comentar (usa "a" y "b"), p. ej. LUCIA vs JASON
+  frase      frase grande estilo subtítulo de TikTok; marca la palabra clave con *asteriscos*
+             (sale en color). Ideal para la serie "historia" en primera persona.
 El primer elemento es el GANCHO: debe enganchar en 2 segundos (cifra, afirmación o pregunta impactante).
 A mitad del video aparece solo un aviso "SÍGUENOS"; no hace falta terminar con un botón.
 Un elemento sin "voz" aparece a la vez que el anterior (o al empezar la sección).
@@ -50,6 +52,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import sfx  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 24000
+TONO = 1  # semitonos que se sube la voz (lo fija el JSON con "tono")
 AQUI = os.path.dirname(os.path.abspath(__file__))
 MODELOS = os.path.join(AQUI, "..", "modelos")
 URL_MODELOS = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
@@ -349,6 +352,8 @@ def elemento_img(e, texto=None):
         d.text(((W - f.getlength("=")) / 2, yt), "=", font=f, fill=(255, 120, 200, 255))
         d.text((W * 0.73 - f.getlength(b) / 2, yt), b, font=f, fill=BLANCO + (255,))
         return img
+    if tipo == "frase":
+        return frase_img(txt)
     if tipo == "sello":
         col = (60, 220, 100) if e.get("color") == "verde" else (235, 50, 60)
         f = fnt(BEBAS, 170)
@@ -391,6 +396,49 @@ def elemento_img(e, texto=None):
             d.text(((W - f.getlength(l)) / 2, 26 + i * 82), l, font=f, fill=OSCURO + (255,))
         return img
     raise ValueError(f"tipo desconocido: {tipo}")
+
+
+COLORES_CLAVE = [AMARILLO, (255, 90, 160), VERDE, (70, 190, 255)]
+
+
+def frase_img(texto):
+    """Frase grande en mayúsculas; las palabras entre *asteriscos* van en color."""
+    f = fnt(BEBAS, 118)
+    palabras, n_clave = [], 0
+    for w in texto.split():
+        clave = w.startswith("*") or w.endswith("*") or "*" in w
+        limpio = w.replace("*", "").upper()
+        col = BLANCO
+        if clave:
+            col = COLORES_CLAVE[n_clave % len(COLORES_CLAVE)]
+            if w.endswith("*") or w.count("*") == 2:
+                n_clave += 1
+        palabras.append((limpio, col))
+    esp = f.getlength(" ")
+    lineas, act, ancho = [], [], 0
+    for w, c in palabras:
+        lw = f.getlength(w)
+        if act and ancho + esp + lw > 960:
+            lineas.append(act)
+            act, ancho = [], 0
+        ancho += (esp if act else 0) + lw
+        act.append((w, c, lw))
+    lineas.append(act)
+    lh = 122
+    img = Image.new("RGBA", (W, lh * len(lineas) + 40), (0, 0, 0, 0))
+    s = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    for capa, sombra in ((s, True), (img, False)):
+        d = ImageDraw.Draw(capa)
+        for i, l in enumerate(lineas):
+            total = sum(x[2] for x in l) + esp * (len(l) - 1)
+            x = (W - total) / 2
+            for w, c, lw in l:
+                if sombra:
+                    d.text((x + 5, 18 + i * lh), w, font=f, fill=(0, 0, 0, 200), stroke_width=7, stroke_fill=(0, 0, 0, 200))
+                else:
+                    d.text((x, 12 + i * lh), w, font=f, fill=c + (255,), stroke_width=7, stroke_fill=OSCURO + (255,))
+                x += lw + esp
+    return Image.alpha_composite(s.filter(ImageFilter.GaussianBlur(6)), img)
 
 
 def numero_parcial(texto, p):
@@ -529,6 +577,8 @@ def main():
     g = json.load(open(ruta, encoding="utf-8"))
     semilla = sum(map(ord, json.dumps(g["secciones"], ensure_ascii=False)[:400]))
 
+    global TONO
+    TONO = g.get("tono", 1)
     lineas, refs = [], []
     for si, s in enumerate(g["secciones"]):
         conv = [ei for ei, e in enumerate(s["elementos"]) if e.get("voz")]
@@ -536,7 +586,7 @@ def main():
             pausa = 0.55 if k == len(conv) - 1 else 0.18
             lineas.append((s["elementos"][ei]["voz"], pausa))
             refs.append((si, ei))
-    audio, tiempos = sintetizar(lineas, g.get("voz", "em_santa"), g.get("velocidad", 1.1))
+    audio, tiempos = sintetizar(lineas, g.get("voz", "ef_dora"), g.get("velocidad", 1.25))
     dur = len(audio) / SR + 1.4
 
     secciones = []
@@ -569,7 +619,7 @@ def main():
     eventos, golpes = [], []
     sonidos = {"insignia": ("ding", 0.45), "titulo": ("whoosh", 0.6), "subtitulo": ("whoosh", 0.4),
                "nota": ("pop", 0.35), "parrafo": ("pop", 0.35), "fila": ("whoosh", 0.4), "destacado": ("impacto", 0.55),
-               "opciones": ("pop", 0.7), "boton": ("pop", 0.6), "sello": ("impacto", 0.9), "numero": ("impacto", 0.75)}
+               "opciones": ("pop", 0.7), "frase": ("whoosh", 0.35), "boton": ("pop", 0.6), "sello": ("impacto", 0.9), "numero": ("impacto", 0.75)}
     for si, s in enumerate(secciones):
         for ei, e in enumerate(s["elementos"]):
             nombre, vol = sonidos.get(e["tipo"], (None, 0))
@@ -615,7 +665,8 @@ def main():
         "ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "lista.txt"),
         "-i", os.path.join(tmp, "voz.wav"), "-i", os.path.join(tmp, "musica.wav"), "-i", os.path.join(tmp, "efectos.wav"),
         "-filter_complex",
-        "[1:a]aresample=48000,asplit=2[vo][sc];[2:a]aresample=48000,volume=0.40[mu];[3:a]aresample=48000,volume=0.5[fx];"
+        f"[1:a]asetrate={int(SR * 2 ** (TONO / 12))},aresample={SR},atempo={2 ** (-TONO / 12):.5f},aresample=48000,asplit=2[vo][sc];"
+        "[2:a]aresample=48000,volume=0.40[mu];[3:a]aresample=48000,volume=0.5[fx];"
         "[mu][sc]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=300[duck];"
         "[duck][vo][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",

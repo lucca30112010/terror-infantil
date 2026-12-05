@@ -8,7 +8,8 @@ La historia es un JSON con:
   escenas       lista de {"fondo": bosque|casa|habitacion|escuela|desvan|parque, "texto": "..."}
   cierre        frase final que enlaza con el gancho para que el video se vea en bucle (sin "suscríbete")
   gancho        frase inicial impactante (0-2 s), se muestra en grande
-  voz           opcional: em_santa (por defecto), ef_dora, em_alex
+  voz           opcional: ef_dora (por defecto, a velocidad 1.25 y +1 semitono), em_santa, em_alex
+  velocidad, tono  opcionales (por defecto 1.25 y 1)
   presentacion  opcional: frase del búho Susurro (si falta, se elige una)
   escenas[].susto  opcional true: golpe de sonido, flash y temblor al empezar esa escena
   titulo_youtube, descripcion, etiquetas   (se usan al subir a YouTube)
@@ -33,6 +34,7 @@ import sfx
 
 W, H, FPS = 1080, 1920, 30
 SR = 24000
+TONO = 1  # semitonos que se sube la voz (lo fija el JSON con "tono")
 AQUI = os.path.dirname(os.path.abspath(__file__))
 MODELOS = os.path.join(AQUI, "modelos")
 URL_MODELOS = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
@@ -486,8 +488,10 @@ def main():
         AQUI, "videos", os.path.splitext(os.path.basename(hist_ruta))[0] + ".mp4")
     h = json.load(open(hist_ruta, encoding="utf-8"))
     semilla = sum(map(ord, h["titulo"]))
-    voz = h.get("voz", "em_santa")
-    vel = h.get("velocidad", 1.0)
+    voz = h.get("voz", "ef_dora")
+    vel = h.get("velocidad", 1.25)
+    global TONO
+    TONO = h.get("tono", 1)
     presentacion = h.get("presentacion") or PRESENTACIONES[semilla % len(PRESENTACIONES)]
 
     lineas = [(h["gancho"], 0.35, "gancho", None, vel * 0.95), (presentacion, 0.45, "buho")]
@@ -553,7 +557,8 @@ def main():
         "ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "lista.txt"),
         "-i", os.path.join(tmp, "voz.wav"), "-i", os.path.join(tmp, "musica.wav"), "-i", os.path.join(tmp, "efectos.wav"),
         "-filter_complex",
-        "[1:a]aresample=48000,asplit=2[vo][sc];[2:a]aresample=48000,volume=0.30[mu];[3:a]aresample=48000,volume=0.55[fx];"
+        f"[1:a]asetrate={int(SR * 2 ** (TONO / 12))},aresample={SR},atempo={2 ** (-TONO / 12):.5f},aresample=48000,asplit=2[vo][sc];"
+        "[2:a]aresample=48000,volume=0.30[mu];[3:a]aresample=48000,volume=0.55[fx];"
         "[mu][sc]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[duck];"
         "[duck][vo][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",

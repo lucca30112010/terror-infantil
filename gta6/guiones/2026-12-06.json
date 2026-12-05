@@ -1,37 +1,116 @@
 {
   "serie": "datos",
   "cabecera": "SECRETOS DE LOS SANTOS",
-  "voz": "em_santa",
-  "velocidad": 1.12,
   "secciones": [
-    {"elementos": [
-      {"tipo": "numero", "texto": "$3.790", "voz": "Tres mil setecientos noventa millones de dólares..."},
-      {"tipo": "destacado", "texto": "¡en un solo día!", "voz": "¡en un solo día!"},
-      {"tipo": "subtitulo", "texto": "y no es lo más loco de GTA 6", "voz": "Y no es lo más loco de GTA seis."}
-    ]},
-    {"elementos": [
-      {"tipo": "insignia", "texto": "DATO #1"},
-      {"tipo": "titulo", "texto": "Rompió YouTube", "voz": "Su primer tráiler rompió YouTube:"},
-      {"tipo": "numero", "texto": "93", "voz": "más de noventa y tres millones de visitas"},
-      {"tipo": "unidad", "texto": "millones de visitas en 24 h"},
-      {"tipo": "parrafo", "texto": "Le quitó el récord a MrBeast. El tráiler de videojuego más visto de la historia.", "voz": "en un día. Le quitó el récord a Místerbist."}
-    ]},
-    {"elementos": [
-      {"tipo": "insignia", "texto": "DATO #2"},
-      {"tipo": "titulo", "texto": "Leonida es Florida", "voz": "Y Leonida es Florida:"},
-      {"tipo": "fila", "a": "Vice City", "b": "Miami", "voz": "Vais Siti es Miami,"},
-      {"tipo": "fila", "a": "Grassrivers", "b": "Everglades", "voz": "Grasrívers son los Éverglades..."},
-      {"tipo": "destacado", "texto": "pero el Monte Kalaga es inventado", "voz": "pero el monte Kalaga es inventado..."},
-      {"tipo": "parrafo", "texto": "¡Porque en Florida no hay montañas!", "voz": "¡porque en Florida no hay montañas!"}
-    ]},
-    {"elementos": [
-      {"tipo": "titulo", "texto": "¿Quién es mejor?", "voz": "Ahora dime tú: ¿quién es mejor protagonista?"},
-      {"tipo": "opciones", "a": "Lucia", "b": "Jason", "voz": "¿Lucía o Jason? Te leo en comentarios."}
-    ]}
+    {
+      "elementos": [
+        {
+          "tipo": "numero",
+          "texto": "$3.790",
+          "voz": "Tres mil setecientos noventa millones de dólares..."
+        },
+        {
+          "tipo": "destacado",
+          "texto": "¡en un solo día!",
+          "voz": "¡en un solo día!"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "y no es lo más loco de GTA 6",
+          "voz": "Y no es lo más loco de GTA seis."
+        }
+      ]
+    },
+    {
+      "elementos": [
+        {
+          "tipo": "insignia",
+          "texto": "DATO #1"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Rompió YouTube",
+          "voz": "Su primer tráiler rompió YouTube:"
+        },
+        {
+          "tipo": "numero",
+          "texto": "93",
+          "voz": "más de noventa y tres millones de visitas"
+        },
+        {
+          "tipo": "unidad",
+          "texto": "millones de visitas en 24 h"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Le quitó el récord a MrBeast. El tráiler de videojuego más visto de la historia.",
+          "voz": "en un día. Le quitó el récord a Místerbist."
+        }
+      ]
+    },
+    {
+      "elementos": [
+        {
+          "tipo": "insignia",
+          "texto": "DATO #2"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Leonida es Florida",
+          "voz": "Y Leonida es Florida:"
+        },
+        {
+          "tipo": "fila",
+          "a": "Vice City",
+          "b": "Miami",
+          "voz": "Vais Siti es Miami,"
+        },
+        {
+          "tipo": "fila",
+          "a": "Grassrivers",
+          "b": "Everglades",
+          "voz": "Grasrívers son los Éverglades..."
+        },
+        {
+          "tipo": "destacado",
+          "texto": "pero el Monte Kalaga es inventado",
+          "voz": "pero el monte Kalaga es inventado..."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¡Porque en Florida no hay montañas!",
+          "voz": "¡porque en Florida no hay montañas!"
+        }
+      ]
+    },
+    {
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Quién es mejor?",
+          "voz": "Ahora dime tú: ¿quién es mejor protagonista?"
+        },
+        {
+          "tipo": "opciones",
+          "a": "Lucia",
+          "b": "Jason",
+          "voz": "¿Lucía o Jason? Te leo en comentarios."
+        }
+      ]
+    }
   ],
   "titulo_youtube": "GTA 6 ganó $3.790 MILLONES en UN día 🤯 (y no es lo más loco)",
   "descripcion": "3.790 millones de dólares en 24 horas, un tráiler que le quitó el récord a MrBeast y una montaña que no existe en Florida... ¿Lucia o Jason? Te leo 👇\n\nFuentes: Take-Two (ventas del primer día), YouTube (récord del tráiler), PC Gamer (mapa de Leonida).\n\n#gta6 #gtavi #gta #shorts",
-  "etiquetas": ["gta 6", "gta vi", "gta 6 datos", "secretos gta 6", "curiosidades gta 6", "leonida", "vice city", "lucia jason"],
+  "etiquetas": [
+    "gta 6",
+    "gta vi",
+    "gta 6 datos",
+    "secretos gta 6",
+    "curiosidades gta 6",
+    "leonida",
+    "vice city",
+    "lucia jason"
+  ],
   "fuentes": [
     "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records",
     "https://www.forbes.com/sites/antoniopequenoiv/2026/11/20/gta-6-raked-in-38-billion-sales-on-first-day-the-largest-entertainment-launch-ever/",

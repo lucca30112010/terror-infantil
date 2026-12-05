@@ -36,6 +36,7 @@ Short vertical (1080x1920, 40-60 s) con estética synthwave (atardecer, palmeras
 | `mito` | "¿Mito o verdad?": 2-3 afirmaciones y su veredicto | titulo, parrafo, sello (rojo MITO / verde VERDAD) |
 | `noticia` | La noticia de GTA 6 del día/semana (solo si hay una de fuente fiable) | destacado, titulo, parrafo |
 | `record` | Récords y cifras de GTA 6 | numero, unidad, destacado |
+| `historia` | Historia en primera persona, graciosa y con la que el jugador se identifique ("Estuve 3 días sin dormir por GTA 6..."), con un dato real dentro | frase (palabra clave entre *asteriscos*), opciones |
 
 Pon `"serie"` en el guion y apúntala en el registro.
 
@@ -48,7 +49,7 @@ Pon `"serie"` en el guion y apúntala en el registro.
   "¿Vice City o Los Santos?", "¿Mito o verdad?"). El aviso "SÍGUENOS" ya sale solo a mitad del video.
 - **Título de YouTube llamativo** con la cifra o el dato más fuerte + emoji, sin mentir (máx. 100 caracteres).
 - En `voz` escribe los números con letras y los nombres en inglés como suenan
-  ("Vais Siti", "Místerbist", "GTA seis"). Voz por defecto `em_santa` (la más expresiva).
+  ("Vais Siti", "Místerbist", "GTA seis"). Voz por defecto: Dora rápida (`ef_dora`, velocidad 1.25, +1 semitono), elegida por el dueño; no pongas `voz` ni `velocidad` en el guion.
 - No uses imágenes, logos, capturas ni música de Rockstar: solo los gráficos propios del generador.
 - Descripción con las fuentes y hashtags `#gta6 #gtavi #gta #shorts`.
 
@@ -68,3 +69,6 @@ Pon `"serie"` en el guion y apúntala en el registro.
   Si a las 18:30 sigue sin poder subirse, súbelo al día siguiente como público.
 - Si Windsor dice que la cuenta `158043` no está disponible, usa `get_connectors` para ver el id actual
   de la misma cuenta (el id cambia si se vuelve a conectar) y actualiza este archivo.
+
+- La serie `historia` es humor/sketch: que se note que es una historia, no la presentes como noticia real.
+  Los datos que meta dentro sí deben ser reales y con fuente.
