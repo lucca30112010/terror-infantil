@@ -1,0 +1,16 @@
+{
+  "gancho": "Cada mañana, en la pizarra del cole aparecía un dibujo nuevo... y nadie sabía quién lo hacía.",
+  "titulo": "El dibujante del desván",
+  "escenas": [
+    {"fondo": "escuela", "texto": "El lunes, un gato con sombrero. El martes, una luna que sonreía."},
+    {"fondo": "escuela", "texto": "La profe decía que era una broma. Pero Mateo vio que las tizas tenían huellas diminutas."},
+    {"fondo": "casa", "texto": "Esa tarde, Mateo dejó una nota junto a la pizarra: ¿Quién eres?"},
+    {"fondo": "desvan", "susto": true, "texto": "Al día siguiente, unas huellas de tiza subían hasta el desván. Mateo y la profe abrieron la puerta... y dos ojitos brillaron en la oscuridad."},
+    {"fondo": "desvan", "texto": "Era un fantasmita, pequeño como un calcetín, rodeado de dibujos. Solo quería que alguien viera su arte."},
+    {"fondo": "escuela", "texto": "Desde entonces, Mateo le deja tizas de colores cada tarde."}
+  ],
+  "cierre": "Y cada mañana... en la pizarra aparece un dibujo nuevo.",
+  "titulo_youtube": "¿Quién dibujaba en la pizarra por las noches? 👻✏️ Historia de miedo para niños",
+  "descripcion": "Cada mañana aparecía un dibujo nuevo en la pizarra del cole... y unas huellas diminutas en las tizas. Mateo decidió descubrir quién era.\n\nUna historia de miedo suave para niños, con final tierno. ¡Nueva historia cada día a las 19:00!\n\n#historiasdemiedo #cuentosparaniños #terrorinfantil #shorts",
+  "etiquetas": ["historias de miedo para niños", "cuentos de terror infantil", "terror infantil", "fantasma bueno", "cuentos para niños", "shorts"]
+}
