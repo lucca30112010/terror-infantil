@@ -22,3 +22,4 @@ Si el dueño contrata un plan de pago de Windsor, se puede volver a un video dia
 | Fecha | Canal | Video |
 |---|---|---|
 | 2026-12-10 | Terror | https://www.youtube.com/watch?v=HiQauqfxIEo |
+| 2026-12-19 | GTA 6 | https://www.youtube.com/watch?v=3sUhSxXklOI |
