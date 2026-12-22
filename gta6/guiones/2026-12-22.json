@@ -1,0 +1,54 @@
+{
+  "serie": "mito",
+  "cabecera": "¿MITO O VERDAD?",
+  "secciones": [
+    {
+      "elementos": [
+        {"tipo": "destacado", "texto": "¿GTA 6 gratis en PC?", "voz": "¿GTA seis gratis en PC?"},
+        {"tipo": "titulo", "texto": "¡NO LO DESCARGUES!", "voz": "¡No lo descargues!"},
+        {"tipo": "subtitulo", "texto": "3 mitos de GTA 6 que te creíste", "voz": "Tres cosas de GTA seis que te creíste."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "#1"},
+        {"tipo": "titulo", "texto": "Ya está en PC", "voz": "Uno: ya se puede jugar en PC."},
+        {"tipo": "sello", "texto": "MITO", "color": "rojo", "voz": "¡Mito!"},
+        {"tipo": "parrafo", "texto": "Solo salió en PS5 y Xbox Series. Las descargas de PC son estafas que roban contraseñas.", "voz": "Solo salió en PlayStation cinco y Xbox. Esas descargas son estafas que te roban las contraseñas."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "#2"},
+        {"tipo": "titulo", "texto": "Va a 60 FPS", "voz": "Dos: en consola va a sesenta fotogramas."},
+        {"tipo": "sello", "texto": "MITO", "color": "rojo", "voz": "¡Mito!"},
+        {"tipo": "parrafo", "texto": "Rockstar confirmó 30 FPS en todas las consolas... ¡incluso en PS5 Pro!", "voz": "Rockstar confirmó treinta en todas las consolas... ¡incluso en la PlayStation cinco Pro!"}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "#3"},
+        {"tipo": "titulo", "texto": "Se retrasó 2 veces", "voz": "Tres: se retrasó dos veces."},
+        {"tipo": "sello", "texto": "VERDAD", "color": "verde", "voz": "¡Verdad!"},
+        {"tipo": "parrafo", "texto": "Otoño 2025 → mayo 2026 → 19 de noviembre de 2026. ¡13 años después de GTA 5!", "voz": "De otoño de dos mil veinticinco, a mayo, y al final al diecinueve de noviembre. ¡Trece años después de GTA cinco!"}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "titulo", "texto": "¿Y tú qué haces?", "voz": "¿Y tú qué haces?"},
+        {"tipo": "opciones", "a": "Consola ya", "b": "Espero el PC", "voz": "¿Lo juegas ya en consola o esperas al PC? Te leo en comentarios."}
+      ]
+    }
+  ],
+  "titulo_youtube": "¿GTA 6 GRATIS en PC? ⚠️ NO lo descargues (3 mitos que te creíste)",
+  "descripcion": "¿GTA 6 en PC? ¿60 FPS? ¿Dos retrasos? Mito o verdad, con fuentes 👇 ¿Consola ya o esperas al PC?\n\n⚠️ Rockstar no ha anunciado versión de PC: cualquier descarga de GTA 6 para PC es una estafa.\n\nFuentes: Rockstar Games (plataformas y 30 FPS), McAfee y TechRadar (estafas de descargas falsas), PC Gamer y TechRadar (retrasos).\n\n#gta6 #gtavi #gta #shorts",
+  "etiquetas": ["gta 6", "gta vi", "gta 6 pc", "gta 6 mitos", "mito o verdad gta 6", "gta 6 30 fps", "gta 6 retraso", "gta 6 estafa"],
+  "fuentes": [
+    "https://www.mcafee.com/blogs/mcafee-news/gta-6-meccha-chameleon-gaming-scams-fall-gaming-releases/",
+    "https://techradar.com/pro/security/gta-vi-fans-beware-experts-warn-a-new-wave-of-scam-websites-is-offering-early-access-but-just-stealing-your-bank-details-instead",
+    "https://techradar.com/gaming/gta-6-will-launch-at-30fps-on-ps5-and-xbox-for-now-confirms-rockstar-but-while-60fps-is-reportedly-possible-its-a-40fps-mode-we-really-want-to-see",
+    "https://www.tomshardware.com/video-games/grand-theft-auto-6-will-run-at-only-30-fps-on-consoles-at-launch-no-performance-mode-promised-even-the-souped-up-ps5-pro-might-not-get-60-fps-support",
+    "https://www.techradar.com/gaming/grand-theft-auto-6-delayed-again-but-itll-still-ship-in-2026",
+    "https://www.pcgamer.com/games/action/grand-theft-auto-6-is-delayed-to-november-these-extra-months-will-allow-us-to-finish-the-game-with-the-level-of-polish-you-have-come-to-expect-and-deserve"
+  ]
+}
