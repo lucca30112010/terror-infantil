@@ -1,0 +1,54 @@
+{
+  "serie": "historias",
+  "cabecera": "TU MENTE, EXPLICADA",
+  "cta": "UNA IDEA PARA TU MENTE CADA DÍA · SÍGUENOS",
+  "narrador": {"voz": "ef_dora", "vel": 0.97, "tono": 0},
+  "personajes": {
+    "diego": {"peinado": "rizado", "piel": 2, "pelo": 0, "ropa": 3, "pantalon": 1, "gafas": false,
+              "voz": "em_alex", "vel": 1.08, "tono": 0},
+    "madre": {"peinado": "coleta", "piel": 2, "pelo": 2, "ropa": 4, "pantalon": 2, "gafas": true,
+              "voz": "ef_dora", "vel": 1.05, "tono": 2}
+  },
+  "escenas": [
+    {
+      "fondo": "cocina",
+      "personajes": [{"id": "madre", "x": 300, "cara": "neutral"}, {"id": "diego", "x": 780, "cara": "enfadado"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "¿Cuántas veces has dicho «estoy bien»... sin estarlo?", "tarjeta": "«ESTOY BIEN»"},
+        {"quien": "madre", "texto": "Diego, ¿qué te pasa?", "caras": {"madre": "preocupado"}},
+        {"quien": "diego", "texto": "¡Nada! ¡Estoy bien!", "icono": {"tipo": "nube", "sobre": "diego"}}
+      ]
+    },
+    {
+      "fondo": "habitacion_noche",
+      "personajes": [{"id": "diego", "x": 540, "cara": "triste", "pose": "cara"}],
+      "lineas": [
+        {"quien": "diego", "texto": "¿Por qué estoy tan raro?", "pensamiento": true},
+        {"quien": "narrador", "texto": "Si no le pones nombre a lo que sientes, tu cerebro sigue en alarma.",
+         "tarjeta": "ETIQUETADO AFECTIVO", "caras": {"diego": "pensativo"}, "poses": {"diego": "normal"}},
+        {"quien": "narrador", "texto": "En un estudio de la UCLA, nombrar la emoción calmó la amígdala, la alarma del cerebro."}
+      ]
+    },
+    {
+      "fondo": "cocina",
+      "personajes": [{"id": "madre", "x": 300, "cara": "neutral"}, {"id": "diego", "x": 780, "cara": "pensativo"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "El truco: termina la frase «me siento...» con una palabra concreta.",
+         "tarjeta": "ME SIENTO...", "icono": {"tipo": "bombilla", "sobre": "diego"}},
+        {"quien": "diego", "texto": "Me siento... frustrado. Suspendí el examen.",
+         "caras": {"diego": "triste", "madre": "preocupado"}},
+        {"quien": "madre", "texto": "Gracias por contármelo. Lo vemos juntos.",
+         "caras": {"diego": "feliz", "madre": "feliz"}, "icono": {"tipo": "corazones", "sobre": "diego"}, "poses": {"madre": "abiertos"}},
+        {"quien": "narrador", "texto": "¿Qué palabra usarías tú hoy? Te leo en comentarios.",
+         "tarjeta": "¿CÓMO TE SIENTES?", "nota": "Contenido divulgativo. No sustituye la ayuda de un profesional."}
+      ]
+    }
+  ],
+  "titulo_youtube": "Por qué decir «estoy bien» te hace sentir PEOR 🧠",
+  "descripcion": "Diego dice «estoy bien»... pero no lo está. Ponerle nombre a lo que sientes (etiquetado afectivo) ayuda a calmar la alarma del cerebro. Prueba hoy a terminar la frase «me siento...» con una palabra concreta. ¿Qué palabra usarías tú? 👇\n\n📚 Fuentes:\n- Lieberman, Eisenberger, Crockett, Tom, Pfeifer y Way (2007). Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421-428.\n- UCLA Health (2007): Putting feelings into words produces therapeutic effects in the brain.\n\nEste contenido es divulgativo y no sustituye la ayuda de un profesional de la salud mental. Si lo estás pasando mal, habla con alguien de confianza o con un profesional. En España puedes llamar gratis al 024 (24 h). Si estás en otro país, busca la línea de ayuda de tu zona.\n\n#saludmental #psicologia #bienestar #shorts",
+  "etiquetas": ["salud mental", "psicología", "etiquetado afectivo", "emociones", "gestión emocional", "adolescentes", "animación", "shorts"],
+  "fuentes": [
+    "https://pubmed.ncbi.nlm.nih.gov/17576282/",
+    "https://www.uclahealth.org/news/release/putting-feelings-into-words-produces-therapeutic-effects-in-the-brain-ucla-neuroimaging-study-supports-ancient-buddhist-teachings"
+  ]
+}
