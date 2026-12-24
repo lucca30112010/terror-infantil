@@ -1,0 +1,15 @@
+{
+  "gancho": "En Nochebuena, las campanillas del desván sonaron solas... tin, tin, tin.",
+  "titulo": "Tin, tin, tin...",
+  "escenas": [
+    {"fondo": "casa", "texto": "Toda la familia dormía. Pero Leo oyó el sonido otra vez, justo encima de su cabeza."},
+    {"fondo": "desvan", "texto": "Subió con su linterna. Allí estaba la vieja caja de los adornos... y se movía."},
+    {"fondo": "desvan", "susto": true, "texto": "La tapa se levantó despacio. Dentro brillaban dos ojos verdes. ¡Tin, tin, tin!"},
+    {"fondo": "desvan", "texto": "¡Era Bigotes, su gato! Se había hecho una cama de espumillón, con una campanilla en la cola."},
+    {"fondo": "habitacion", "texto": "Leo lo bajó en brazos, y los dos se quedaron dormidos junto al árbol."}
+  ],
+  "cierre": "Pero Bigotes dormía a su lado... entonces, ¿quién hacía sonar ahora las campanillas?",
+  "titulo_youtube": "¿Quién tocaba las campanillas en Nochebuena? 🔔👀 Historia de miedo para niños",
+  "descripcion": "En Nochebuena, algo hacía sonar las campanillas del desván... y la caja de adornos se movía sola. Leo subió con su linterna para descubrirlo.\n\nUna historia de miedo suave y navideña para niños, con final sorpresa. ¡Feliz Navidad desde Susurros de Medianoche!\n\n#historiasdemiedo #cuentosparaniños #terrorinfantil #navidad #shorts",
+  "etiquetas": ["historias de miedo para niños", "cuentos de terror infantil", "terror infantil", "cuento de navidad", "nochebuena", "cuentos para niños", "shorts"]
+}
