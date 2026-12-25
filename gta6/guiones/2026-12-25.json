@@ -1,0 +1,48 @@
+{
+  "serie": "real",
+  "cabecera": "GTA 6 VS LA VIDA REAL",
+  "secciones": [
+    {
+      "elementos": [
+        {"tipo": "destacado", "texto": "Este pueblo de GTA 6 existe", "voz": "Este pueblo de GTA seis existe de verdad..."},
+        {"tipo": "titulo", "texto": "¡Y HUELE A AZÚCAR!", "voz": "¡y huele a azúcar!"},
+        {"tipo": "subtitulo", "texto": "3 lugares de Leonida en la vida real", "voz": "Tres lugares de Leonida que puedes visitar."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "LUGAR #1"},
+        {"tipo": "fila", "a": "Leonida Keys", "b": "Cayos de Florida", "voz": "Leonida Kis son los Cayos de Florida."},
+        {"tipo": "parrafo", "texto": "Los fans reconocen en los tráilers un puente como el Seven Mile Bridge: ¡11 km sobre el mar!", "voz": "En los tráilers sale un puente igualito al Seven Mail Bridch: ¡once kilómetros sobre el mar!"}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "LUGAR #2"},
+        {"tipo": "fila", "a": "Port Gellhorn", "b": "Costa del Golfo", "voz": "Port Guélhorn es la costa del Golfo,"},
+        {"tipo": "parrafo", "texto": "No copia una sola ciudad: mezcla pueblos costeros como Panama City.", "voz": "pero no copia una sola ciudad: mezcla pueblos como Pánama Siti."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "LUGAR #3"},
+        {"tipo": "fila", "a": "Ambrosia", "b": "Clewiston", "voz": "Y Ambrosia sería Cliúiston,"},
+        {"tipo": "destacado", "texto": "\"El pueblo más dulce de EE. UU.\"", "voz": "que se hace llamar el pueblo más dulce de Estados Unidos..."},
+        {"tipo": "parrafo", "texto": "Vive de su enorme refinería de azúcar junto al lago Okeechobee. ¡Igual que Ambrosia en el juego!", "voz": "porque vive de su refinería de azúcar. ¡Igual que Ambrosia en el juego!"}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "titulo", "texto": "¿Dónde vivirías?", "voz": "Y tú, ¿dónde vivirías?"},
+        {"tipo": "opciones", "a": "Los Cayos", "b": "Vice City", "voz": "¿En los Cayos o en Vais Siti? Te leo en comentarios."}
+      ]
+    }
+  ],
+  "titulo_youtube": "Este pueblo de GTA 6 EXISTE… y huele a azúcar 🍬 (Leonida vs vida real)",
+  "descripcion": "Leonida Keys, Port Gellhorn y Ambrosia… ¿en qué lugares reales de Florida se inspiran? ¿Vivirías en los Cayos o en Vice City? 👇\n\nComparaciones basadas en análisis del mapa de medios y fans (Rockstar no ha confirmado equivalentes oficiales).\n\nFuentes: PC Gamer (mapa de Leonida), GTABase (Leonida vs Florida real).\n\n#gta6 #gtavi #gta #shorts",
+  "etiquetas": ["gta 6", "gta vi", "gta 6 vida real", "leonida", "gta 6 mapa", "florida", "ambrosia gta 6", "leonida keys"],
+  "fuentes": [
+    "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+    "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations"
+  ]
+}
