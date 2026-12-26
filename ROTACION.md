@@ -29,3 +29,4 @@ Si el dueño contrata un plan de pago de Windsor, se puede volver a un video dia
 | 2026-12-23 | Salud mental | https://www.youtube.com/watch?v=ofoDXrnUwfE |
 | 2026-12-24 | Terror | https://www.youtube.com/watch?v=OrF7zBlOh0g |
 | 2026-12-25 | GTA 6 | https://www.youtube.com/watch?v=X3lPW-PKxg0 |
+| 2026-12-26 | Salud mental | https://www.youtube.com/watch?v=vCSfsLjmOPI |
