@@ -1,0 +1,50 @@
+{
+  "serie": "historias",
+  "cabecera": "TU MENTE, EXPLICADA",
+  "cta": "UNA IDEA PARA TU MENTE CADA DÍA · SÍGUENOS",
+  "narrador": {"voz": "ef_dora", "vel": 0.97, "tono": 0},
+  "personajes": {
+    "carla": {"peinado": "largo", "piel": 0, "pelo": 3, "ropa": 0, "pantalon": 1, "gafas": false,
+              "voz": "ef_dora", "vel": 1.1, "tono": 4},
+    "ivan": {"peinado": "corto", "piel": 3, "pelo": 0, "ropa": 2, "pantalon": 0, "gafas": true,
+             "voz": "em_santa", "vel": 1.05, "tono": -1},
+    "sara": {"peinado": "coleta", "piel": 1, "pelo": 4, "ropa": 5, "pantalon": 2, "gafas": false,
+             "voz": "ef_dora", "vel": 1.12, "tono": 2}
+  },
+  "escenas": [
+    {
+      "fondo": "habitacion",
+      "personajes": [{"id": "carla", "x": 540, "cara": "sorprendido", "pose": "cara"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "¿Sientes que TODOS se fijan en tus fallos?", "voz": "¿Sientes que todos se fijan en tus fallos?", "tarjeta": "TODOS ME MIRAN"},
+        {"quien": "carla", "texto": "¡Me he cortado mal el flequillo! ¡Qué desastre!", "caras": {"carla": "preocupado"}}
+      ]
+    },
+    {
+      "fondo": "parque",
+      "personajes": [{"id": "ivan", "x": 220, "cara": "feliz"}, {"id": "sara", "x": 860, "cara": "feliz"}, {"id": "carla", "x": 540, "cara": "preocupado"}],
+      "lineas": [
+        {"quien": "carla", "texto": "Seguro que están mirando mi flequillo...", "pensamiento": true, "icono": {"tipo": "nube", "sobre": "carla"}},
+        {"quien": "ivan", "texto": "¡Carla! ¿Vamos a por un helado?"},
+        {"quien": "narrador", "texto": "Nadie lo había notado. Se llama efecto foco: creemos que somos el centro de atención.",
+         "tarjeta": "EFECTO FOCO", "caras": {"carla": "sorprendido"}},
+        {"quien": "narrador", "texto": "En un experimento con camisetas vergonzosas, los alumnos creían que la mitad se fijaría. En realidad, fueron muchos menos."}
+      ]
+    },
+    {
+      "fondo": "calle",
+      "personajes": [{"id": "carla", "x": 380, "cara": "pensativo"}, {"id": "sara", "x": 760, "cara": "feliz"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "El truco: pregúntate «¿me fijaría yo en esto en otra persona?»",
+         "tarjeta": "¿ME FIJARÍA YO?", "icono": {"tipo": "bombilla", "sobre": "carla"}},
+        {"quien": "carla", "texto": "Pues... ni me acuerdo del pelo de Sara ayer.", "caras": {"carla": "feliz"}, "icono": {"tipo": "estrellas", "sobre": "carla"}},
+        {"quien": "narrador", "texto": "¿Qué te da vergüenza que los demás noten? Te leo en comentarios.",
+         "tarjeta": "¿TE PASA A TI?", "nota": "Contenido divulgativo. No sustituye la ayuda de un profesional."}
+      ]
+    }
+  ],
+  "titulo_youtube": "No, NO todos te están mirando 👀 (el efecto foco)",
+  "descripcion": "Carla se cortó mal el flequillo y sintió que todo el mundo la miraba... pero nadie se dio cuenta. Es el efecto foco: sobrestimamos cuánto se fijan los demás en nosotros. Prueba hoy a preguntarte: «¿me fijaría yo en esto en otra persona?» 👇\n\n📚 Fuente:\n- Gilovich, Medvec y Savitsky (2000). The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology, 78(2), 211-222.\n\nEste contenido es divulgativo y no sustituye la ayuda de un profesional de la salud mental. Si lo estás pasando mal, habla con alguien de confianza o con un profesional. En España puedes llamar gratis al 024 (24 h). Si estás en otro país, busca la línea de ayuda de tu zona.\n\n#saludmental #psicologia #bienestar #shorts",
+  "etiquetas": ["salud mental", "psicología", "efecto foco", "vergüenza", "ansiedad social", "autoestima", "animación", "shorts"],
+  "fuentes": ["https://pubmed.ncbi.nlm.nih.gov/10707330/"]
+}
