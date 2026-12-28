@@ -72,3 +72,10 @@ Pon `"serie"` en el guion y apúntala en el registro.
 
 - La serie `historia` es humor/sketch: que se note que es una historia, no la presentes como noticia real.
   Los datos que meta dentro sí deben ser reales y con fuente.
+
+## Aprendido de las estadísticas
+
+- Semana 21-27 dic 2026: `mito` («¿GTA 6 GRATIS en PC?», gancho de aviso) 1.137 visitas y 54 % visto;
+  `real` (Leonida vs vida real) 913 visitas y solo 32 % visto. Prioriza `mito` y `record`
+  (gancho con aviso o cifra fuerte); usa `real` como mucho una vez cada dos semanas y solo con un lugar
+  muy sorprendente en el primer segundo.
