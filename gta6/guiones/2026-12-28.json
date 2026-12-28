@@ -1,0 +1,53 @@
+{
+  "serie": "record",
+  "cabecera": "RÉCORDS DE LOS SANTOS",
+  "secciones": [
+    {
+      "elementos": [
+        {"tipo": "numero", "texto": "99", "voz": "Noventa y nueve..."},
+        {"tipo": "destacado", "texto": "¡sobre 100 en Metacritic!", "voz": "¡sobre cien en Métacritic!"},
+        {"tipo": "subtitulo", "texto": "y empató con un juego de 1998", "voz": "Y empató con un juego de mil novecientos noventa y ocho."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "RÉCORD #1"},
+        {"tipo": "titulo", "texto": "La mejor nota", "voz": "GTA seis igualó la nota más alta de la historia de Métacritic,"},
+        {"tipo": "fila", "a": "GTA 6", "b": "Zelda: Ocarina of Time", "voz": "la de Zelda Ocarina of Taim."},
+        {"tipo": "parrafo", "texto": "Más de 140 reseñas de la prensa y ni una sola nota mixta o negativa al salir.", "voz": "Más de ciento cuarenta reseñas y ni una sola negativa."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "RÉCORD #2"},
+        {"tipo": "titulo", "texto": "Superó a sus hermanos", "voz": "Y superó a sus hermanos:"},
+        {"tipo": "fila", "a": "GTA IV", "b": "98", "voz": "GTA cuatro sacó noventa y ocho,"},
+        {"tipo": "fila", "a": "GTA V", "b": "97", "voz": "y GTA cinco, noventa y siete."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "RÉCORD #3"},
+        {"tipo": "numero", "texto": "475", "voz": "Pero lo más loco: su segundo tráiler tuvo cuatrocientos setenta y cinco millones"},
+        {"tipo": "unidad", "texto": "millones de visitas en 24 h", "voz": "de visitas en un día,"},
+        {"tipo": "destacado", "texto": "¡más que Deadpool y Lobezno!", "voz": "¡más que el tráiler de Dédpul y Lobezno!"},
+        {"tipo": "parrafo", "texto": "Contando todas las plataformas, según Rockstar. El mayor estreno de un video de la historia.", "voz": "El mayor estreno de un video de la historia."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "titulo", "texto": "¿Se merece el 99?", "voz": "¿Se merece el noventa y nueve?"},
+        {"tipo": "opciones", "a": "Obra maestra", "b": "Exagerado", "voz": "¿Obra maestra o exagerado? Te leo en comentarios."}
+      ]
+    }
+  ],
+  "titulo_youtube": "GTA 6 sacó un 99… y empató con un juego de 1998 🤯",
+  "descripcion": "Un 99 en Metacritic (empatado con Zelda: Ocarina of Time), por encima de GTA IV y GTA V, y un tráiler con 475 millones de visitas en 24 horas. ¿Obra maestra o exagerado? 👇\n\nFuentes: Metacritic (vía Digital Trends y Dexerto), TechRadar y The Hollywood Reporter (visitas del tráiler 2, dato de Rockstar en todas las plataformas).\n\n#gta6 #gtavi #gta #shorts",
+  "etiquetas": ["gta 6", "gta vi", "gta 6 metacritic", "gta 6 99", "gta 6 récord", "gta 6 tráiler 2", "ocarina of time", "gta 6 reseñas"],
+  "fuentes": [
+    "https://digitaltrends.com/gaming/gta-6-opens-to-roaring-critical-acclaim-matching-zeldas-historic-score",
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+    "https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours",
+    "https://www.hollywoodreporter.com/business/business-news/gta-6-trailer-2-views-record-1236210396/"
+  ]
+}
