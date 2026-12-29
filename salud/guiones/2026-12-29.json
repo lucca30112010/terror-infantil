@@ -1,0 +1,51 @@
+{
+  "serie": "historias",
+  "cabecera": "TU MENTE, EXPLICADA",
+  "cta": "UNA IDEA PARA TU MENTE CADA DÍA · SÍGUENOS",
+  "narrador": {"voz": "ef_dora", "vel": 0.97, "tono": 0},
+  "personajes": {
+    "pablo": {"peinado": "corto", "piel": 1, "pelo": 2, "ropa": 4, "pantalon": 1, "gafas": false,
+              "voz": "em_santa", "vel": 1.05, "tono": -1},
+    "elena": {"peinado": "rizado", "piel": 2, "pelo": 1, "ropa": 3, "pantalon": 0, "gafas": true,
+              "voz": "ef_dora", "vel": 1.1, "tono": 3}
+  },
+  "escenas": [
+    {
+      "fondo": "oficina",
+      "personajes": [{"id": "pablo", "x": 540, "cara": "pensativo"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "«Ya lo haré mañana»... ¿cuántas veces lo has dicho esta semana?",
+         "tarjeta": "«YA LO HARÉ MAÑANA»"},
+        {"quien": "pablo", "texto": "El informe... bah, primero miro el móvil un ratito.", "caras": {"pablo": "neutral"}}
+      ]
+    },
+    {
+      "fondo": "habitacion_noche",
+      "personajes": [{"id": "pablo", "x": 540, "cara": "preocupado", "pose": "cara"}],
+      "lineas": [
+        {"quien": "pablo", "texto": "¡Mañana se entrega y no he empezado!", "pensamiento": true, "icono": {"tipo": "nube", "sobre": "pablo"}},
+        {"quien": "narrador", "texto": "Pablo no es vago. Procrastinar no es un problema de tiempo, sino de emociones.",
+         "tarjeta": "PROCRASTINACIÓN", "caras": {"pablo": "pensativo"}, "poses": {"pablo": "normal"}},
+        {"quien": "narrador", "texto": "Los psicólogos Sirois y Pychyl lo explican: huimos del mal rato de ahora... y se lo pasamos a nuestro yo del futuro."}
+      ]
+    },
+    {
+      "fondo": "oficina",
+      "personajes": [{"id": "elena", "x": 260, "cara": "feliz"}, {"id": "pablo", "x": 760, "cara": "neutral"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "El truco: no pienses en terminar. Ponte cinco minutos, solo para empezar.",
+         "voz": "El truco: no pienses en terminar. Ponte cinco minutos, solo para empezar.",
+         "tarjeta": "SOLO 5 MINUTOS", "icono": {"tipo": "bombilla", "sobre": "pablo"}, "poses": {"pablo": "escribe"}},
+        {"quien": "pablo", "texto": "¡Llevo media hora! Empezar era lo difícil.", "caras": {"pablo": "feliz"},
+         "icono": {"tipo": "estrellas", "sobre": "pablo"}, "poses": {"pablo": "abiertos"}},
+        {"quien": "elena", "texto": "¿Pablo trabajando antes de tiempo? ¡Milagro!", "caras": {"elena": "sorprendido"}},
+        {"quien": "narrador", "texto": "¿Qué llevas días dejando para mañana? Te leo en comentarios.",
+         "tarjeta": "¿Y TÚ QUÉ APLAZAS?", "nota": "Contenido divulgativo. No sustituye la ayuda de un profesional."}
+      ]
+    }
+  ],
+  "titulo_youtube": "«Ya lo haré mañana»: por qué lo dejas TODO para luego 🧠",
+  "descripcion": "Pablo deja el informe para mañana... otra vez. No es pereza: según la psicología, procrastinar es huir de una emoción incómoda, no un problema de organización. Prueba hoy la regla de los 5 minutos: ponte solo a empezar. ¿Qué llevas días aplazando? 👇\n\n📚 Fuente:\n- Sirois y Pychyl (2013). Procrastination and the priority of short-term mood regulation: consequences for future self. Social and Personality Psychology Compass, 7(2), 115-127.\n\nEste contenido es divulgativo y no sustituye la ayuda de un profesional de la salud mental. Si lo estás pasando mal, habla con alguien de confianza o con un profesional. En España puedes llamar gratis al 024 (24 h). Si estás en otro país, busca la línea de ayuda de tu zona.\n\n#saludmental #psicologia #bienestar #shorts",
+  "etiquetas": ["salud mental", "psicología", "procrastinación", "ya lo haré mañana", "productividad", "emociones", "animación", "shorts"],
+  "fuentes": ["https://eprints.whiterose.ac.uk/91793", "https://www.apa.org/news/podcasts/speaking-of-psychology/procrastinate"]
+}
