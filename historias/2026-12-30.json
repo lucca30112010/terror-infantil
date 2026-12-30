@@ -1,0 +1,15 @@
+{
+  "gancho": "Cada noche, a las doce en punto, sonaban doce campanadas... en una casa sin reloj.",
+  "titulo": "Doce campanadas",
+  "escenas": [
+    {"fondo": "habitacion", "texto": "Martina las contaba desde la cama. Dong... dong... Siempre doce. Ni una más."},
+    {"fondo": "casa", "texto": "Por la mañana buscó por toda la casa. No había campanas. Ni relojes. Solo unas pepitas de uva en el pasillo."},
+    {"fondo": "casa", "susto": true, "texto": "Esa noche bajó de puntillas. Del salón salía un brillo... y una sombrita, sentada en el sofá, hacía ¡DONG!"},
+    {"fondo": "casa", "texto": "¡Era su hermano Hugo! Con una cuchara y una sartén, ensayaba las campanadas de Nochevieja comiendo uvas."},
+    {"fondo": "habitacion", "texto": "«¡Es que soy muy lento con las uvas!», susurró. Martina se rio tanto que se unió al ensayo."}
+  ],
+  "cierre": "Pero Hugo ya dormía... y esta noche, en el salón, volvieron a sonar doce campanadas.",
+  "titulo_youtube": "12 campanadas cada noche… en una casa SIN reloj 🔔🍇 Historia de miedo para niños",
+  "descripcion": "Cada noche, a las doce, sonaban doce campanadas en una casa donde no había ningún reloj. Martina bajó de puntillas para descubrir de dónde venían.\n\nUna historia de miedo suave y graciosa para niños, justo antes de Nochevieja. ¡Feliz Año Nuevo desde Susurros de Medianoche!\n\n#historiasdemiedo #cuentosparaniños #terrorinfantil #nochevieja #shorts",
+  "etiquetas": ["historias de miedo para niños", "cuentos de terror infantil", "terror infantil", "nochevieja", "campanadas", "cuentos para niños", "shorts"]
+}
