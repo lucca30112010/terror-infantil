@@ -1,0 +1,54 @@
+{
+  "serie": "mito",
+  "cabecera": "¿MITO O VERDAD?",
+  "secciones": [
+    {
+      "elementos": [
+        {"tipo": "destacado", "texto": "¿Buscas el online de GTA 6?", "voz": "¿Buscas el online de GTA seis?"},
+        {"tipo": "titulo", "texto": "¡NO EXISTE!", "voz": "¡No existe!"},
+        {"tipo": "subtitulo", "texto": "3 cosas del online que te creíste", "voz": "Tres cosas del online que te creíste."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "#1"},
+        {"tipo": "titulo", "texto": "Trae online", "voz": "Uno: GTA seis trae online desde el primer día."},
+        {"tipo": "sello", "texto": "MITO", "color": "rojo", "voz": "¡Mito!"},
+        {"tipo": "parrafo", "texto": "Rockstar lo presenta como un juego para un jugador. Solo historia, con Lucia y Jason.", "voz": "Rockstar lo presenta como un juego para un jugador. Solo historia."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "#2"},
+        {"tipo": "titulo", "texto": "GTA Online se acaba", "voz": "Dos: el GTA Online de siempre va a cerrar."},
+        {"tipo": "sello", "texto": "MITO", "color": "rojo", "voz": "¡Mito!"},
+        {"tipo": "parrafo", "texto": "El jefe de Take-Two dijo que lo seguirán actualizando tras GTA 6.", "voz": "El jefe de Teik Tu dijo que lo seguirán actualizando."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "insignia", "texto": "#3"},
+        {"tipo": "titulo", "texto": "Llega en verano 2027", "voz": "Tres: el online nuevo llega en verano de dos mil veintisiete."},
+        {"tipo": "sello", "texto": "RUMOR", "color": "amarillo", "voz": "¡Rumor!"},
+        {"tipo": "parrafo", "texto": "Según Kotaku, saldría unos 6 meses después del juego, quizá en beta. Rockstar no lo ha confirmado.", "voz": "Según Kótaku, saldría unos seis meses después, quizá en beta. Rockstar no lo ha confirmado."}
+      ]
+    },
+    {
+      "elementos": [
+        {"tipo": "titulo", "texto": "¿Qué prefieres?", "voz": "¿Y tú qué prefieres?"},
+        {"tipo": "opciones", "a": "Historia", "b": "Online", "voz": "¿Historia u online? Te leo en comentarios."}
+      ]
+    }
+  ],
+  "titulo_youtube": "¿Dónde está el ONLINE de GTA 6? 🤔 (3 cosas que te creíste)",
+  "descripcion": "¿GTA 6 tiene online? ¿Cierra GTA Online? ¿Llega en 2027? Mito, verdad o rumor 👇 ¿Historia u online?\n\nFuentes: PC Gamer y GamesRadar (GTA 6 como experiencia para un jugador), GamesRadar y TweakTown (Take-Two seguirá con GTA Online), Dexerto y Wccftech (informe de Kotaku sobre el online en 2027, sin confirmar por Rockstar).\n\n#gta6 #gtavi #gta #shorts",
+  "etiquetas": ["gta 6", "gta vi", "gta 6 online", "gta online", "gta 6 multijugador", "gta 6 mitos", "mito o verdad gta 6", "gta 6 2027"],
+  "fuentes": [
+    "https://pcgamer.com/games/action/gta-6-is-a-singleplayer-experience-leaving-me-to-question-whats-going-on-with-gta-online/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-looks-unlikely-for-launch-as-rockstar-refers-to-the-game-as-a-single-player-experience/",
+    "https://www.gamesradar.com/games/grand-theft-auto/i-dont-know-where-gta-online-performance-goes-after-the-release-of-gta-6-take-two-boss-says-but-he-doesnt-expect-it-to-decline/",
+    "https://tweaktown.com/news/113044/gta-online-will-continue-after-gta-6s-release-take-two-reiterates",
+    "https://dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
+    "https://wccftech.com/grand-theft-auto-vi-online-beta-summer-2027-red-dead-online/"
+  ]
+}

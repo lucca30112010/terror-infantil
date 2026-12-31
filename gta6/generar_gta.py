@@ -25,7 +25,7 @@ Tipos de elemento (todos con "texto"; "voz" opcional = lo que dice el narrador c
   parrafo    texto explicativo en recuadro oscuro
   fila       comparación "A = B" (usa "a" y "b" en vez de "texto")
   boton      botón blanco con flecha (llamada a seguir)
-  sello      sello inclinado tipo "MITO" / "VERDAD" (usa "color": "rojo" o "verde")
+  sello      sello inclinado tipo "MITO" / "VERDAD" (usa "color": "rojo", "verde" o "amarillo" para RUMOR)
   opciones   pregunta de dos opciones para comentar (usa "a" y "b"), p. ej. LUCIA vs JASON
   frase      frase grande estilo subtítulo de TikTok; marca la palabra clave con *asteriscos*
              (sale en color). Ideal para la serie "historia" en primera persona.
@@ -357,7 +357,7 @@ def elemento_img(e, texto=None):
     if tipo == "frase":
         return frase_img(txt)
     if tipo == "sello":
-        col = (60, 220, 100) if e.get("color") == "verde" else (235, 50, 60)
+        col = {"verde": (60, 220, 100), "amarillo": (250, 200, 40)}.get(e.get("color"), (235, 50, 60))
         f = fnt(BEBAS, 170)
         tw = f.getlength(txt.upper())
         sello = Image.new("RGBA", (int(tw) + 120, 260), (0, 0, 0, 0))

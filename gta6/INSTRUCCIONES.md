@@ -33,7 +33,7 @@ Short vertical (1080x1920, 40-60 s) con estética synthwave (atardecer, palmeras
 |---|---|---|
 | `datos` | "X datos de GTA 6 que casi nadie sabe" (2-3 datos) | insignia, titulo, numero, unidad, parrafo |
 | `real` | "GTA 6 vs la vida real": lugares de Leonida y su equivalente real | titulo, fila, destacado |
-| `mito` | "¿Mito o verdad?": 2-3 afirmaciones y su veredicto | titulo, parrafo, sello (rojo MITO / verde VERDAD) |
+| `mito` | "¿Mito o verdad?": 2-3 afirmaciones y su veredicto | titulo, parrafo, sello (rojo MITO / verde VERDAD / amarillo RUMOR para lo no confirmado) |
 | `noticia` | La noticia de GTA 6 del día/semana (solo si hay una de fuente fiable) | destacado, titulo, parrafo |
 | `record` | Récords y cifras de GTA 6 | numero, unidad, destacado |
 | `historia` | Historia en primera persona, graciosa y con la que el jugador se identifique ("Estuve 3 días sin dormir por GTA 6..."), con un dato real dentro | frase (palabra clave entre *asteriscos*), opciones |
