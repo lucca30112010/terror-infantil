@@ -1,0 +1,50 @@
+{
+  "serie": "historias",
+  "cabecera": "TU MENTE, EXPLICADA",
+  "cta": "UNA IDEA PARA TU MENTE CADA DÍA · SÍGUENOS",
+  "narrador": {"voz": "ef_dora", "vel": 0.97, "tono": 0},
+  "personajes": {
+    "lucas": {"peinado": "corto", "piel": 3, "pelo": 0, "ropa": 1, "pantalon": 2, "gafas": false,
+              "voz": "em_alex", "vel": 1.08, "tono": 0},
+    "rosa": {"peinado": "coleta", "piel": 1, "pelo": 5, "ropa": 5, "pantalon": 1, "gafas": true,
+             "voz": "ef_dora", "vel": 1.0, "tono": 2}
+  },
+  "escenas": [
+    {
+      "fondo": "cocina",
+      "personajes": [{"id": "rosa", "x": 280, "cara": "feliz"}, {"id": "lucas", "x": 780, "cara": "feliz", "pose": "arriba"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "¿Crear un hábito en 21 días? Es mentira.", "voz": "¿Crear un hábito en veintiún días? Es mentira.", "tarjeta": "¿21 DÍAS?"},
+        {"quien": "lucas", "texto": "¡Abuela, este año hago ejercicio TODOS los días!", "icono": {"tipo": "estrellas", "sobre": "lucas"}},
+        {"quien": "rosa", "texto": "Eso dijiste el año pasado, cariño.", "caras": {"lucas": "sorprendido"}, "poses": {"lucas": "normal"}}
+      ]
+    },
+    {
+      "fondo": "habitacion_noche",
+      "personajes": [{"id": "lucas", "x": 540, "cara": "triste", "pose": "cara"}],
+      "lineas": [
+        {"quien": "lucas", "texto": "Ayer fallé un día... ya lo he estropeado todo.", "pensamiento": true, "icono": {"tipo": "nube", "sobre": "lucas"}},
+        {"quien": "narrador", "texto": "En un estudio del University College de Londres, crear un hábito costó de media 66 días.",
+         "voz": "En un estudio del University College de Londres, crear un hábito costó de media sesenta y seis días.",
+         "tarjeta": "66 DÍAS DE MEDIA", "caras": {"lucas": "sorprendido"}, "poses": {"lucas": "normal"}},
+        {"quien": "narrador", "texto": "Y lo mejor: fallar un día suelto casi no cambiaba nada.", "caras": {"lucas": "pensativo"}}
+      ]
+    },
+    {
+      "fondo": "parque",
+      "personajes": [{"id": "lucas", "x": 540, "cara": "pensativo"}],
+      "lineas": [
+        {"quien": "narrador", "texto": "El truco: empieza pequeño y átalo a algo que ya haces. «Después del desayuno, diez sentadillas».",
+         "tarjeta": "PEQUEÑO + SEÑAL", "icono": {"tipo": "bombilla", "sobre": "lucas"}},
+        {"quien": "lucas", "texto": "¡Día treinta! Y ya ni lo pienso.", "voz": "¡Día treinta! Y ya ni lo pienso.",
+         "caras": {"lucas": "feliz"}, "poses": {"lucas": "abiertos"}, "icono": {"tipo": "estrellas", "sobre": "lucas"}},
+        {"quien": "narrador", "texto": "¿Qué hábito quieres empezar este año? Te leo en comentarios.",
+         "tarjeta": "¿TU HÁBITO 2027?", "nota": "Contenido divulgativo. No sustituye la ayuda de un profesional."}
+      ]
+    }
+  ],
+  "titulo_youtube": "¿21 días para crear un hábito? Es MENTIRA 🧠 (propósitos 2027)",
+  "descripcion": "Lucas promete hacer ejercicio todos los días... y al fallar uno, lo deja. Pero la ciencia dice otra cosa: crear un hábito lleva de media 66 días (no 21) y fallar un día suelto casi no importa. Empieza pequeño y átalo a algo que ya haces. ¿Qué hábito quieres empezar este año? 👇\n\n📚 Fuente:\n- Lally, van Jaarsveld, Potts y Wardle (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009.\n\nEste contenido es divulgativo y no sustituye la ayuda de un profesional de la salud mental. Si lo estás pasando mal, habla con alguien de confianza o con un profesional. En España puedes llamar gratis al 024 (24 h). Si estás en otro país, busca la línea de ayuda de tu zona.\n\n#saludmental #psicologia #bienestar #shorts",
+  "etiquetas": ["salud mental", "psicología", "hábitos", "propósitos de año nuevo", "66 días", "motivación", "animación", "shorts"],
+  "fuentes": ["https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit", "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/"]
+}
