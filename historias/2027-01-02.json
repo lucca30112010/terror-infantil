@@ -1,0 +1,15 @@
+{
+  "gancho": "Cada mañana, el muñeco de nieve estaba un poquito más cerca de la ventana de Inés...",
+  "titulo": "Más cerca",
+  "escenas": [
+    {"fondo": "parque", "texto": "Inés lo había hecho en el parque, con su bufanda roja y una zanahoria de nariz."},
+    {"fondo": "bosque", "texto": "Al día siguiente estaba junto a los árboles. Al otro, en la calle. Y no había huellas en la nieve."},
+    {"fondo": "casa", "susto": true, "texto": "La tercera noche, Inés miró por la ventana... y el muñeco estaba justo enfrente, mirándola con sus ojos de carbón."},
+    {"fondo": "casa", "texto": "Salió con su papá, temblando. Pero el muñeco solo tenía una nota en la bufanda: «Gracias. Hacía mucho frío en el parque»."},
+    {"fondo": "habitacion", "texto": "Nadie en la casa había escrito esa nota. Y la letra... era muy, muy redonda."}
+  ],
+  "cierre": "Y esta mañana, el muñeco ya no estaba en la calle... sino en el jardín de Inés.",
+  "titulo_youtube": "El muñeco de nieve se acercaba cada noche… ⛄👀 Historia de miedo para niños",
+  "descripcion": "Inés hizo un muñeco de nieve en el parque... y cada mañana aparecía un poco más cerca de su ventana, sin dejar huellas. Hasta que una noche encontró una nota en su bufanda.\n\nUna historia de miedo suave para niños, con un misterio sin resolver. ¡Nueva historia de Susurros de Medianoche cada pocos días a las 19:00!\n\n#historiasdemiedo #cuentosparaniños #terrorinfantil #shorts",
+  "etiquetas": ["historias de miedo para niños", "cuentos de terror infantil", "terror infantil", "muñeco de nieve", "cuentos de invierno", "cuentos para niños", "shorts"]
+}
